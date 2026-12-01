@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906200700097",
+  "barcode_printed": "8906200700097",
+  "barcode_format": "EAN-13",
+  "name": "Multi-Vitamin for Men",
+  "brand": "naturamore",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Microcrystalline cellulose (Diluent), Tricalcium phosphate (Diluent), Hydroxypropyl methyl cellulose (Coating agent), Hardira extract (Curcuma longa), Magnesium stearate (Lubricant), Dextrose (Coating agent), Ethyl cellulose (Coating agent), Sodium carboxymethyl cellulose (Coating agent), Purified talc (Anti-adherent), Spirulina extract",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906200700097",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

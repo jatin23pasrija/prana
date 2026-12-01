@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08901058030792",
+  "barcode_printed": "8901058030792",
+  "barcode_format": "EAN-13",
+  "name": "Veg Atta Noodles",
+  "brand": "maggi",
+  "category": "noodles",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Noodles: Wheat flour (Atta) (86.2%), Palm oil, Iodised salt, Wheat gluten, Minerals (Calcium carbonate, Iron), Thickeners (508, 412), Humectant (451(i)), Acidity regulators (501(i), 500(ii)), Stabiliser (451(i)), Antioxidant (306)., Tastemaker: Mixed spices (Onion powder, Coriander powder, Turmeric powder, Ginger powder, Garlic powder, Cumin powder, Fenugreek powder, Black pepper powder, Clove powder, Green cardamom powder, Nutmeg powder), Iodised salt, Sugar, Hydrolysed peanut protein, Hydrolysed groundnut protein, Hydrolysed corn protein, Edible starch, Edible vegetable fat, Anticaking agent (551), Acidity regulator (330), Flavour enhancer (635), Toasted onion (0.3%), Corn oil, Colour (150d), Wheat gluten and Mineral., Allergen note: Contains wheat and nut. May contain milk, oats & soy.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901058030792",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

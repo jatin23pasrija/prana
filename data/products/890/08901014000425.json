@@ -9,12 +9,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Noodles (80.00%): Refined Wheat Flour (Maida), Edible Vegetable Oil (Palm Oil), Tapioca Starch, Iodised Salt, Acidity Regulators (INS 451(i) & INS 500(ii)), Turmeric Powder, Thickener (INS 412) & Antioxidant (INS 319)., Seasoning Mix (12.50%): Sugar, Hydrolysed Vegetable Protein Powder (Soya), Soya Sauce Powder (Soybean, Wheat, Salt), Mixed Spices 4.5% (Red Chilli Powder, Ginger, Black Pepper, White Pepper, Clove, Aniseed, Coriander, Fenugreek, Nutmeg, Turmeric Powder, Flavour Enhancers (INS 631 & INS 627), Natural Colour (INS 150a), Dehydrated Spring Onion, Tomato Powder, Oleoresin Capsicum & Anticaking Agent (INS 551)., Seasoning Oil (7.50%): Edible Vegetable Oil (Palmolein, Soya Bean Oil & Chilli Seed Oil), Colour (INS 160c(i)) & Oleoresin Rosemary.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901014000425",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -30,10 +31,14 @@
     "category": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

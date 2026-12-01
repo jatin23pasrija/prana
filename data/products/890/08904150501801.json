@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08904150501801",
+  "barcode_printed": "8904150501801",
+  "barcode_format": "EAN-13",
+  "name": "Betty Crocker French Vanilla Cake Mix - Easy Baking Delight",
+  "brand": "betty-crocker",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 520,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Refined Wheat Flour (Maida), Sugar, Emulsifier & Stabilizer (INS 412, INS 477, INS 471, INS 415, INS 481(i)), Edible Vegetable Oil (Palm), Baking Powder (Raising Agent INS 500(ii), Acidity Regulator INS 541(i), Raising Agents (INS 341(i), INS 500(ii), INS 341(i)), Iodized Salt, Artificial Flavouring Substance - Vanilla, Colour (INS 110)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904150501801",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

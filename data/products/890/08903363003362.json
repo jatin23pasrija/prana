@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08903363003362",
+  "barcode_printed": "8903363003362",
+  "barcode_format": "EAN-13",
+  "name": "Chocoflakes",
+  "brand": "nutri-delite",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wheat solids (49%) (refined wheat flour (maida) (28%), whole wheat flour (atta) (21%)), Sugar, Oat flour, Rice flour, Cocoa powder (4.3%), Palmolein oil, Liquid glucose, Malt extract, Artificial flavouring substances - chocolate and vanilla, Iodised salt, Calcium carbonate, Soya lecithin (INS 322 (i)), Natural colour (INS 150d), Tocopherol (INS 307b)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8903363003362",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

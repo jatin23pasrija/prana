@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08902351998390",
+  "barcode_printed": "8902351998390",
+  "barcode_format": "EAN-13",
+  "name": "Prime Time Elaichi Flavoured Biscuits",
+  "brand": "sobisco",
+  "category": "biscuits",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "COMMON SALT, MILK & MILK PRODUCTS LULE MILK POWDER), LIQUID GLUCOSE, RAISING AGENTS (500), 1. EMULSIFIER [481(i)), ANTIOXIDANT (223), NATURAL FLAVOURING SUBSTANCE CHI OIL)& ARTIFICIAL FLAVOURING SUBSTANCE (MILK).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8902351998390",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

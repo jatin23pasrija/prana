@@ -8,12 +8,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Amla Pisti (Emblica officinalis) Fruit 220.0 g, Powder of Vidarikand (Pueraria tuberosa) Tuberous root 25.0 g, Methi (Trigonella foenum-graecum) (seeds) 20.0 g, Pipal Small (Piper longum) Fruit 5.0 g, Elaichi (Elettaria cardamomum) Fruit 3.75 g, Kakarsinghi (Pistacia integerrima) Gall 2.5 g, Nag Kesar (Mesua ferrea) Stamen 2.5 g, Dalchini (Cinnamomum zeylanicum) Bark 1.25 g, Patra (Cinnamomum tamala) Leaf 1.0 g, Sounf (Foeniculum vulgare) Seed 1.0 g, Excipients q.s., Preservative: Sodium benzoate, Contains Sucralose",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8904355401814",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -25,10 +26,14 @@
     "brand": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

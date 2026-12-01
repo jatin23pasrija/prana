@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906050111593",
+  "barcode_printed": "8906050111593",
+  "barcode_format": "EAN-13",
+  "name": "Cream-Filled Wafer Rolls Red Velvet",
+  "brand": "chocozay",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Wheat flour, Hydrogenated vegetable Fat, Cocoa solids, Milk solids, Corn Starch, Dextrose monohydrate, Maltodextrin, Emulsifiers (Lecithin (E322), PGPR (E476)), Edible common salt, Flavouring (vanilla, red velvet). May contain trans fat. Natural identical flavouring substance — Vanilla, Red velvet. Added colours — Carmoisine (E122).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906050111593",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

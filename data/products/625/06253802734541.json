@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06253802734541",
+  "barcode_printed": "6253802734541",
+  "barcode_format": "EAN-13",
+  "name": "Flavored Drink Mango",
+  "brand": "justo",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, natural fruit concentrate (white grape juice concentrate, apple juice from concentrate, pear juice from concentrate), natural flavor identical to natural, natural colors (E160a, E160c, E150d, E120, E102), citric acid (acidity regulator), texture stabilizer (E415), sodium benzoate (preservative within permissible limits E211), pectin, sucralose E955.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6253802734541",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

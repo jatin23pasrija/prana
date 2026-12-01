@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906064283859",
+  "barcode_printed": "8906064283859",
+  "barcode_format": "EAN-13",
+  "name": "Butter Cookies",
+  "brand": "euro-dulce",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 340.1942775,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "/ المكونات / INGRÉDIENTS ENG Refined Wheat Flour (Maida), Sugar, Edible Vegetable Shortening (Interesterified Vegetable Palm Oil), Butter (5%), Invert Sugar Syrup, Skimmed Milk Powder, Corn Flour, Salt, Emulsifier (INS 322 from Soya), Raising Agent (INS 500(ii)). CONTAIN ADDED PERMITTED ARTIFICIAL FLAVOUR (BUTTER). (NUMBERS IN BRACKET AS PER INTERNATIONAL NUMBERING SYSTEM). ALLERGY ADVICE Contains Wheat, Corn, Dairy & Soya Product Manufactured in a facility that processes tree nut & peanuts FRE",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906064283859",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08851932426862",
+  "barcode_printed": "8851932426862",
+  "barcode_format": "EAN-13",
+  "name": "Flawless Radiance Even Tone Facial Foam",
+  "brand": "unilever",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Myristic Acid, Glycerin, Aqua, Propylene Glycol, Stearic Acid, Palmitic Acid, Glyceryl Stearate, Lactic Acid, Potassium Hydroxide, Lauric Acid, Sodium Methyl Cocoyl Taurate, Cocamidopropyl Betaine, Niacinamide, Tocopheryl Acetate, Perfume, Polyethylene, Titanium Dioxide, Disodium EDTA, BHT, Limonene, Linalool, CI 73360",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8851932426862",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

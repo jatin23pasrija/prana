@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08904234102481",
+  "barcode_printed": "8904234102481",
+  "barcode_format": "EAN-13",
+  "name": "Cremica Vegetarian Mayo 275 gm",
+  "brand": "cremica",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 275,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Refined Soyabean Oil, Water, Liquid Glucose, Sugar, Milk Solids, Iodized Salt, Acidity Regulators (INS 260, INS 330), Mustard Powder, Stabilizers (INS 415, INS 412, INS 471), Preservatives (INS 202, INS 211), Sequestrant (INS 385)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904234102481",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

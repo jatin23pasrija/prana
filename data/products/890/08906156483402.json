@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906156483402",
+  "barcode_printed": "8906156483402",
+  "barcode_format": "EAN-13",
+  "name": "Jowar Meals Millet Idli Dosa Batter",
+  "brand": "khetika",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "RO Water, Jowar, Rice, Urad dal, Chana dal, Poha, Fenugreek and Himalayan pink salt",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906156483402",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

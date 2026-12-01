@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904417307757",
+  "barcode_printed": "8904417307757",
+  "barcode_format": "EAN-13",
+  "name": "Rosemary Anti-Hair Fall Conditioner",
+  "brand": "mamaearth",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Rosemary Water, Cetearyl Alcohol, Cetrimonium Chloride, Butylene Glycol, Glycerin, Cetyl Alcohol, Behentrimonium Chloride, Fragrance, Phenoxyethanol, Olus Oil, Hydroxypropyl Methylcellulose, Polyquaternium-7, Ethylhexylglycerin, Panthenol, Hydrolyzed Corn Starch, Hydrolyzed Soy Protein, Hydrolyzed Wheat Protein, Hydrolyzed Lupine Protein, Aloe Barbadensis Leaf Juice, Cocos Nucifera (Coconut) Oil, Trigonella Foenum Graecum Seed Extract, Rosmarinus Officinalis (Rosemary) Leaf Oil, Lactic Acid, Sodium Gluconate",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904417307757",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

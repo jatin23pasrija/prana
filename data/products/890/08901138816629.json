@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08901138816629",
+  "barcode_printed": "8901138816629",
+  "barcode_format": "EAN-13",
+  "name": "Neem & Pomegranate Toothpaste",
+  "brand": "organique-by-himalaya-herbal-healthcare",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 150,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Xylitol (from Birch Wood), Glycerin (from Vegetable Oils), Aqua (Water), Hydrated Silica, Calcium Carbonate, Punica Granatum Fruit Extract (Pomegranate)* & Sorbic Acid, Lauryl Glucoside (from Coconut Oil & Glucose), Stevia Rebaudiana Leaf Extract (Stevia), Natural Flavor (using Essential Oils and Botanicals), Sodium Cocoyl Glutamate & Disodium Cocoyl Glutamate (from Amino Acids & Vegetable Oil), Chondrus Crispus (Carrageenan) & Glucose, Menthol (from Mint Leaves)*, Xanthan Gum (Natural Thickener), Sodium Benzoate, Sea Salt, Potassium Sorbate, Thymol (from Ajowan Oil Indian), Melia Azadirachta Leaf Extract (Neem)***, Embelia Ribes Fruit Extract (Vidanga)***, Terminalia Chebula Fruit Extract (Chebulic Myrobalan)***, Terminalia Bellerica Fruit Extract (Belleric Myrobalan)***, Phyllanthus Emblica Fruit Extract (Amla)***, Acacia Arabica Stem Bark Extract (Indian Gum Arabic)***. #Ingredient from Organic Farming ** Organic extracted by supercritical fluid extraction 99.6% of the total ingredients are from natural origin 5.4% of the total ingredients are from Organic Farming Natural Cosmetic certified by ECOCERT Greenlife according to ECOCERT Standard available at http://cosmetics.ecocert.com",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901138816629",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

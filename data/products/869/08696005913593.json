@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08696005913593",
+  "barcode_printed": "8696005913593",
+  "barcode_format": "EAN-13",
+  "name": "Masala Matar",
+  "brand": "aakash",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Green Peas (75%), Edible Vegetable Oil (Palmolein), Iodized Salt, Spices & Condiments (Chilli Powder, Dry Mango Powder, Fennel Seed Powder, Coriander Powder, Black Pepper Powder, Cumin Seeds Powder, Carom Seed Powder, Turmeric Powder, Clove Powder, Cardamom Powder, Dry Ginger Powder, Cinnamon Powder, Nutmeg Powder, Bay Leaf Powder, Asafoetida), Acidity Regulator (INS330), Natural Food Colour (INS 100), Synthetic Food Colour (INS 133), Natural & Nature Identical Flavouring Substances",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8696005913593",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

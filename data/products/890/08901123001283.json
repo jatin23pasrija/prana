@@ -7,12 +7,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Proprietary food: Pie cake 72.1% sugar hydrogenated vegetable fat (palm) cocoa solids milk solids emulsifiers (322,476) nature identical flavouring substances (vanilla) salt stabilizers (407, 407a) acidity regulator (341(ii)) and artificial flavouring substances, Choco covering 25% sugar liquid glucose refined wheat flour (maida) sugar hydrogenated vegetable fat (palm) humectants (420, 422) raising agents (500, 503) emulsifiers (202, 281) edible common salt preservatives (220, 202) stabilizers (440, 401, 461, 415) acidity regulator (341(ii)) and artificial flavouring substances",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901123001283",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +21,14 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

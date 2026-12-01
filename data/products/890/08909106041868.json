@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106041868",
+  "barcode_printed": "8909106041868",
+  "barcode_format": "EAN-13",
+  "name": "Serum Bar",
+  "brand": "unilever",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sodium Cocoyl Isethionate, Palmitic Acid, Stearic Acid, Lauric Acid, Sodium Palmate, Water, Sodium Isethionate, Sodium Stearate, Cocamidopropyl Betaine, Fragrance, Sodium Palm Kernelate, Sodium Chloride, Titanium dioxide, Tetrasodium Etidronate, Tetrasodium EDTA, Zinc Oxide, Glycerin, Alpha-Isomethyl Ionone, Citronellol, Coumarin, Hexyl Cinnamal, Limonene, Linalool",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106041868",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

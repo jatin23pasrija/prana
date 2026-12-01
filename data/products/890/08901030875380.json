@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901030875380",
+  "barcode_printed": "8901030875380",
+  "barcode_format": "EAN-13",
+  "name": "Exfoliating Body Wash",
+  "brand": "unilever",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "WATER, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, SODIUM METHYL LAUROYL TAURATE, SODIUM LAUROYL ISETHIONATE, FRAGRANCE, GLYCERIN, HYDRATED SILICA, CARBOMER, PHENOXYETHANOL, SODIUM HYDROXIDE, STYRENE/ACRYLATES COPOLYMER, STEARIC ACID, LAURIC ACID, HYDROXYSTEARIC ACID, CITRIC ACID, COCO-GLUCOSIDE, SODIUM BENZOATE, SODIUM ISETHIONATE, TETRASODIUM EDTA, SODIUM METHYLTAURATE, PEG-4 DILAURATE, PEG-4 LAURATE, SODIUM CARBONATE, SODIUM HYALURONATE, PEG-4, IODOPROPYNYL BUTYLCARBAMATE, BENZOIC ACID, CAPRYLIC ACID, CAPRIC ACID, ZINC OXIDE, PALMITIC ACID, ARACHIDIC ACID, 12-KETOSTEARYL ACID, PPG-9, ALPHA-ISOMETHYL IONONE, BENZYL SALICYLATE, HEXYL CINNAMAL, LIMONENE, LINALOOL, CI 74160",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901030875380",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

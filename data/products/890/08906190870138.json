@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08906190870138",
+  "barcode_printed": "8906190870138",
+  "barcode_format": "EAN-13",
+  "name": "Sparkling Water",
+  "brand": "jimmy-s",
+  "category": "water",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 600,
+      "unit": "ml"
+    }
+  },
+  "ingredients_raw": "CARBONATED WATER, SWEETENER (968, 955). ADDITY REGULATORS [330, 331 (iii). 500(ii)]. STABILIZER (419. 5) FLAVOURS (NATURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES), PRESERVATIVE (211). COLOURS (150d, 122, 124) CONTAINS NON-CALORIC SWEETENER.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906190870138",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

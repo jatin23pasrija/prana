@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106053120",
+  "barcode_printed": "8909106053120",
+  "barcode_format": "EAN-13",
+  "name": "Classic Malt",
+  "brand": "horlicks",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Malted Barley (33.3%), Wheat Flour (Extracted Wheat Flour) (24%), Milk Solids (24%), Sugar, Wheat Gluten, Minerals, Edible Iodized Salt, Soy Protein Isolate, Vitamins, Emulsifier (INS 471), Acidity Regulator (INS 500(ii)), Natural Color (INS 150a), Contains Wheat, Milk & Soy",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106053120",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -7,12 +7,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "WATER, NATA DE COCO 14% (98% COCONUT WATER, SUGAR), SUGAR, MIXED FRUIT JUICE CONCENTRATE 1.2% (RED GRAPE, STRAWBERRY (0.3%), BLACK CURRANT, CRANBERRY, CHERRY, RASPBERRY (0.2%), RED CURRANT, BLUEBERRY, POMEGRANATE AND ELDERBERRY), ACIDITY REGULATORS (330, 331 (iii), 327), FLAVOURS (NATURE-IDENTICAL AND NATURAL FLAVOURING SUBSTANCES), GELLING AGENT (418), ANTIOXIDANT (385), PRESERVATIVES (211, 202), FOOD COLOUR (129)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906080603761",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +21,14 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

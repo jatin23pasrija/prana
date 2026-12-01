@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "00878776009141",
+  "barcode_printed": "0878776009141",
+  "barcode_format": "EAN-13",
+  "name": "Jaggery Banana Pieces",
+  "brand": "anand",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 340.1942775,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Banana, Jaggery, Dried Ginger, Cardamom, Pepper, Cumin, Refined Palm Oil (RSPO)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0878776009141",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901526629350",
+  "barcode_printed": "8901526629350",
+  "barcode_format": "EAN-13",
+  "name": "Hyaluron Moisture Sealing Conditioner",
+  "brand": "l-oreal",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Aqua / Water, Cetearyl Alcohol, Dimethicone, Glycerin, Behentrimonium Chloride, Citric Acid, Sodium Benzoate, Phenoxyethanol, Hydroxyethylcellulose, Chlorhexidine Digluconate, Linalool, Hexyl Cinnamal, Benzyl Alcohol, Benzyl Salicylate, Limonene, Alpha-Isomethyl Ionone, Coumarin, Citronellol, CI 17200 / Red 33, CI 42090 / Blue 1, Lactic Acid, Sodium Laureth Sulfate, Sodium Hydroxide, Sodium Hyaluronate, Hydroxypropyltrimonium Hydrolyzed Wheat Protein, Hydroxypropyltrimonium Hydrolyzed Corn Starch, Amodimethicone, Isopropyl Alcohol, Cetrimonium Chloride, Parfum / Fragrance",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901526629350",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

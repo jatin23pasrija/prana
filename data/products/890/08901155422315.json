@@ -4,15 +4,23 @@
   "barcode_printed": "8901155422315",
   "barcode_format": "EAN-13",
   "name": "Gits Ready Meals Punjabi Chhole 300G",
+  "brand": "gits",
   "countries": [
     "IN"
   ],
+  "package": {
+    "quantity": {
+      "value": 300,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Kabuli Chana (39%), Onion, Tomato, Water, Sunflower Oil, Coriander, Ginger, Spices & Condiments, Ghee, Salt, Garlic, Pomegranate Seeds, Green Chilli & Corn Flour. ALLERGEN ADVICE: Contains Milk | May contain Wheat, Nuts & Soy | Proprietary Food Category: 16.0 (Prepared Foods) |",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901155422315",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +28,22 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906147701928",
+  "barcode_printed": "8906147701928",
+  "barcode_format": "EAN-13",
+  "name": "Barrier Repair Moisturizer",
+  "brand": "dot-key",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Aqua, Caprylo/Capric Triglyceride, Glycerin, Propanediol, Cetearyl Alcohol, Glyceryl Stearate (and) PEG-100 Stearate, Cetyl Alcohol, Dimethicone, Cyclopentasiloxane (and) Dimethiconol, Niacinamide, Cyclohexasiloxane (and) Dimethicone/Vinyl Dimethicone Crosspolymer, Sodium Hyaluronate, Laminaria Digitata Extract (and) Hydrogenated Starch Hydrolysate (and) Hydroxyethylcellulose, Palmitoyl Tripeptide-1 (and) Palmitoyl Tetrapeptide-7, Cholesterol (and) 1,2-Hexanediol, Xylitylglucoside (and) Anhydroxylitol (and) Xylitol, Sodium Polyacrylate, Ethylhexylglycerin, Hydroxyacetophenone, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Allantoin, Stearic Acid, Olea Europaea (Olive) Fruit Oil, Limnanthes Alba (Meadowfoam) Seed Oil, Tocopheryl Acetate, Camellia Sinensis (White Tea) Extract, D-panthenol, Saccharomyces (Ferment Filtrate) (and) Beta-Glucan (and) Sodium Benzoate (and) Potassium Sorbate, Lactobacillus (and) Lactococcus Ferment Lysate, Citric Acid, Phenoxyethanol, Xanthan Gum, Disodium EDTA, BHT, Fragrance (and) Ethylhexylglycerin",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906147701928",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

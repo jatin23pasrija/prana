@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08901262178594",
+  "barcode_printed": "8901262178594",
+  "barcode_format": "EAN-13",
+  "name": "EPIC Choco Truffle",
+  "brand": "amul",
+  "category": "ice-cream",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 80,
+      "unit": "ml"
+    }
+  },
+  "ingredients_raw": "Inner Layer-Chocolate Ice Cream (72%): Milk solids, sugar, cocoa solids, water, dextrose, acidity regulator (330), emulsifiers (471,491, 322), stabilizers (412,407,410, 440,461); Outer Layer - Choco Layer Coating (28%): Sugar, coconut oil, cocoa solids, cocoa butter, milk solids, emulsifier (322).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901262178594",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901058029765",
+  "barcode_printed": "8901058029765",
+  "barcode_format": "EAN-13",
+  "name": "Spicy Green Chilli",
+  "brand": "maggi",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Noodles: Refined wheat flour, Edible vegetable oil, Iodized salt, Wheat gluten, Thickeners (508 & 412), Mineral (Calcium carbonate), Antioxidant (320), Humectant (451(i))., Masala Tastemaker: Mixed spices (35.64%) [Dried garlic, Onion powder, Coriander powder, Red chilli powder (7.5%), Cumin powder, Turmeric powder, Capsicum powder, Black pepper powder], Iodized salt, Sugar, Thickeners (508 & 412), Hydrolysed groundnut protein, Edible starch, Mineral (Calcium carbonate), Anticaking agent (551), Yeast extract, Edible vegetable oil, Acidity regulator (330) and Nature identical flavouring substances.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901058029765",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

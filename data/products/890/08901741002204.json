@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901741002204",
+  "barcode_printed": "8901741002204",
+  "barcode_format": "EAN-13",
+  "name": "Aloo Chips",
+  "brand": "bingo",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Potatoes, Edible Vegetable Oil (Palm), Iodised Salt, Maltodextrin (E1400), Akabare Chilli, Spices & Condiments, Chilli, Flavour Enhancers (E621, E627, E631), Milk Solids, Sugar, Tomato Powder, Acidity Regulators (E296, E330, E334), Emulsifiers (E433, E471) and Anticaking Agent (E470, E551). Contains Natural and Nature Identical Flavouring Substances.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901741002204",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

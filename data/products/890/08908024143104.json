@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908024143104",
+  "barcode_printed": "8908024143104",
+  "barcode_format": "EAN-13",
+  "name": "Dryfruit Laddubar Mini",
+  "brand": "mama-nourish",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Dates (Safavi, Fardh), Nuts & Seeds (Almonds, Cashews, Pumpkin Seeds Groundnuts, Cardamom), Cow Desi Ghee, Honey",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908024143104",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

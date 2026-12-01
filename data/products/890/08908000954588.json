@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08908000954588",
+  "barcode_printed": "8908000954588",
+  "barcode_format": "EAN-13",
+  "name": "Red Sandal Soap",
+  "brand": "cauvery",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 450,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Sodium Palmate, Sodium palm kernelate, Aqua, Glycerin, Titanium Di oxide, Fragrance and Colour. C.I. No. 12700, 26100 100% free from animal fat.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908000954588",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

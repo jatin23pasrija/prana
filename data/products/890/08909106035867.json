@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106035867",
+  "barcode_printed": "8909106035867",
+  "barcode_format": "EAN-13",
+  "name": "Daily Shine Shampoo",
+  "brand": "unilever",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water (Aqua), Sodium Laureth Sulfate, Dimethiconol, Cocamidopropyl Betaine, Sodium Chloride, Fragrance, Glycerin, Glycol Distearate, Carbomer, Guar Hydroxypropyltrimonium Chloride, Citric Acid, Sodium Benzoate, TEA-Dodecylbenzenesulfonate, Disodium EDTA, Phenoxyethanol, PEG-45M, Mica, Titanium Dioxide, Arginine, Lysine HCl, Hydrolyzed Keratin, Hydrolyzed Collagen, Silica, Benzyl Alcohol, Benzyl Salicylate, Hexyl Cinnamal, Linalool, Citronellol, Coumarin, Geraniol, CI 77891",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106035867",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

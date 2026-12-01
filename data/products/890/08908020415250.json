@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908020415250",
+  "barcode_printed": "8908020415250",
+  "barcode_format": "EAN-13",
+  "name": "Celebration Pack",
+  "brand": "ziggy",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Edible Vegetable Oil (Palmolein, Palm), Refined Wheat Flour (Maida), Liquid Glucose, Milk Solids, Dextrose, Cocoa Solids (2.61%), Sprinkles - Sugar, Edible Vegetable Oil (Palmolein), Wheat Starch, Milk Solids, Cocoa Solids, Hydrogenated Vegetable Fat, Acidity Regulator (330), Natural Flavouring and Flavouring Substances (INS 132, 133, 129, 171, 110, 122, 133, 171), Raising Agent (500(ii)), Salt, Glazing Agent (903), Emulsifiers (471, 322), Edible Gum (414), Stabilizer (414), Emulsifiers (471, 476), Raising Agent (500(ii)), Salt, Edible Starch, Reducing Agent (223), Emulsifiers (322, 471), Raising Agent (500(ii)), Stabilizer (401, 1442, 339(ii), 516), Enzyme (1100(i), 1104)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908020415250",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

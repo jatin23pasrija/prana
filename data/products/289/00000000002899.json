@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "00000000002899",
+  "barcode_printed": "00002899",
+  "barcode_format": "EAN-8",
+  "name": "Ennai kathirikai",
+  "brand": "mr-idly-mrs-saambhaarr",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 200,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Gingelly oil(7%), coriander seeds, chana dal, urad dal, fenugreek seeds, red chilli, coconut (5%), poppy seeds, cumin seeds, black pepper, brinjal, sesame oil(6.5%), mustard seeds, curry leaves, asafoetida (3%), turmeric powder, water, salt, jaggery powder.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/00002899",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

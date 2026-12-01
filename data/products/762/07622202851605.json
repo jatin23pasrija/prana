@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "07622202851605",
+  "barcode_printed": "7622202851605",
+  "barcode_format": "EAN-13",
+  "name": "Gems",
+  "brand": "cadbury",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Refined wheat flour, Starch, Milk solids, Cocoa solids, Edible vegetable fat (Palm kernel oil), Glucose syrup, Emulsifiers (442, 476), Raising agents (500(ii), 503(ii)), Glazing agents (903, 904), Colours (171, 133, 122, 110, 102, 124), Salt, Vanilla flavouring",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/7622202851605",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

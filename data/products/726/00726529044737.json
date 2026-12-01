@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "00726529044737",
+  "barcode_printed": "0726529044737",
+  "barcode_format": "EAN-13",
+  "name": "Almond Brownie & Cacao",
+  "brand": "the-cinnamon-kitchen",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 35,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Almonds (Almond Flour & Butter) (58%), Vegan 70% Dark Chocolate (Cacao, Unrefined Cane Sugar, Cacao Butter) (23%), Coconut Sugar, Flax Seed Powder, Baking Soda, Coffee, Sea Salt",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0726529044737",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

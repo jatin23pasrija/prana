@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904089327985",
+  "barcode_printed": "8904089327985",
+  "barcode_format": "EAN-13",
+  "name": "Rajbhog Ice Cream",
+  "brand": "milk",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Added Water, Milk Solids, Sugar, Cashew Nuts (4.6%), Almond (1.8%), Pistachio nuts (0.9%), Emulsifiers and Stabilizers (INS 466, INS 412, INS 407a, INS 410, INS 471), Cardamom, Nature Identical (Saffron) Flavoring Substances, Saffron (0.02%), Synthetic Food Colours (INS 110, INS 102)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904089327985",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106035782",
+  "barcode_printed": "8909106035782",
+  "barcode_format": "EAN-13",
+  "name": "Anti-Dandruff Shampoo",
+  "brand": "unilever",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Dimethiconol, Glycerin, Sodium Chloride, Perfume, Carbomer, Sodium Salicylate, Guar Hydroxypropyltrimonium Chloride, Zinc Sulfate, Citric Acid, Sodium Benzoate, Sodium Hydroxide, TEA-Dodecylbenzenesulfonate, Cyclopentasiloxane, Cyclohexasiloxane, Disodium EDTA, Phenoxyethanol, Methylchloroisothiazolinone, Methylisothiazolinone, CI 17200, CI 19140",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106035782",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

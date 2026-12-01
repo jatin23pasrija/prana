@@ -14,12 +14,13 @@
       "unit": "ml"
     }
   },
+  "ingredients_raw": "Water, Sodium Laureth Sulfate, Dimethicone (and) TEA-Dodecylbenzenesulfonate, Cocamidopropyl Betaine, Sodium Laureth Sulfate (and) Cocamide MEA (and) Cocamide DEA (and) Glycol Distearate (and) Cocamidopropyl Betaine, Sodium Chloride, Cetyl Alcohol, Guar Hydroxypropyltrimonium Chloride, Disodium EDTA, Carbomer, Mica (and) Titanium Dioxide, Sodium Hydroxide, PEG-45M, Citric Acid, D-Panthenol, Punica Granatum (Pomegranate) Fruit Extract, Fragaria Ananassa (Strawberry) Fruit Extract, Methylchloroisothiazolinone (and) Methylisothiazolinone, Perfume, CI 45100",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8904035421460",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -35,10 +36,14 @@
     "package": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

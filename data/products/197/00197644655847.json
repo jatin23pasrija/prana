@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00197644655847",
+  "barcode_printed": "0197644655847",
+  "barcode_format": "EAN-13",
+  "name": "Amritbhog Makhana",
+  "brand": "shrishti-traders",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Makhana",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0197644655847",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

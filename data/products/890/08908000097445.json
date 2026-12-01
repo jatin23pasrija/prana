@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08908000097445",
+  "barcode_printed": "8908000097445",
+  "barcode_format": "EAN-13",
+  "name": "Gaia Crunchy Muesli Nutty Delight 400 gm",
+  "brand": "gaia",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 400,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Wheat Flakes [50.89%], Rolled Oats [16.0%], Corn Flakes [13.0%], Raisins [7.0%], Invert Sugar Syrup [6.50%], Almonds [4.50%], Liquid Glucose, Honey, Honey Powder, Antioxidant (INS 310)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908000097445",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

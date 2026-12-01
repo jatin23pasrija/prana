@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904134038057",
+  "barcode_printed": "8904134038057",
+  "barcode_format": "EAN-13",
+  "name": "Rosemary Tea Tree Shampoo",
+  "brand": "soulflower",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Aqua 46.4%, Sodium cocoyl isethionate 15%, Amla Extract 11%, Lauryl Glucoside 10%, Cocoyl Glucoside 8%, Aloe Vera Extract 4%, Vegetable Glycerin 3%, Salicylic Acid 2%, Niacinamide 1%, Betaine Extract 1%, Ethylene Glycol Distearate 1%, Rosemary Extract 1%, Polyquaternium 37 1%, Glycolic Extract 1%, Coconut Milk 1%, Hyaluronic Acid 1%, Vitamin B5 1%, Hydrolysed Soya Protein 0.8%, Fucyl K 712 (Sodium Benzonate 0.5%, Glyceryl Oleate 0.5%, Fragrance 0.2%, Citric Acid 0.2%, Sodium Benzoate 0.2%, Sodium Gluconate 0.2%, Sodium PCA 0.2%, Glyceryl Caprylate 0.2%, Hydroxypropyltrimonium Hydrolyzed Rice Protein 0.2%, Vitamin E 0.2%",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904134038057",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

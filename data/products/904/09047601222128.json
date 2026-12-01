@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "gtin": "09047601222128",
+  "barcode_printed": "9047601222128",
+  "barcode_format": "EAN-13",
+  "name": "Good life chill powder",
+  "countries": [
+    "IN"
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/9047601222128",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

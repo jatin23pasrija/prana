@@ -11,15 +11,16 @@
   "package": {
     "quantity": {
       "value": 1000,
-      "unit": "g"
+      "unit": "ml"
     }
   },
+  "ingredients_raw": "Each 100ml Juice/Swaras Contains: Lajjalu (Mimosa pudica Linn.) Sd. 0.5gm, Mandukparni (Centella asiatica) Wp. 0.5gm, Shatavari (Asparagus racemosus) Rt. 0.5gm, Jatamansi (Nardostachys jatamansi) Rt. 0.5gm, Jyotishmati (Celastrus paniculatus Wild) Sd. 0.5gm, Suddh shilajit (Bitumen Mineral) Ext. 0.5gm, Gokshur (Tribulus terrestris) Fr. 0.5gm, Karchur (Curcuma zedoaria) Rt. 0.5gm, Sariva (Hemidesmus indicus) Rt. 0.5gm, Rasna (Pluchea lanceolata) Lf. 0.5gm, Punarnwa (Boerhaavia diffusa) Rt. 0.5gm, Anardana (Punica granatum) Fr. 0.5gm, Daruharida (Berberis aristata) St. Brk. 0.5gm, Shigru patra (Moringa oleifera Lam) Lf. 0.5gm, Brahmi (Bacopa monnieri) Plt. 0.5gm, Pippali (Piper longum) Fr. 0.5gm, Pippalimool (Piper Longum) Rt. 0.5gm, Chavya (Piper retrofractum Vahl.) Rt. 0.5gm, Chitrak mool (Plumbago Zeylanica) Rt. 0.5gm, Shunthi (Zingiber officinale) Rz. 0.5gm, Giloy (Tinospora cordifolia) St. 0.5gm, Durva (Cynodon dactylon) Lf. 0.5gm, Gugglu (Commiphora wighti) Ext. 0.7gm, Kanchnar (Bauhinia variegata) St.Brk. 0.9gm with permitted class II preservatives less than 0.3%.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906037152373",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -35,10 +36,14 @@
     "package": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

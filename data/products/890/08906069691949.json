@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906069691949",
+  "barcode_printed": "8906069691949",
+  "barcode_format": "EAN-13",
+  "name": "Apple Drink",
+  "brand": "mania",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, Sugar, Apple Juice Concentrate (2.1%) (Equivalent to 14% Apple Juice (Reconstituted)), Acidity Regulators (INS 296, INS 330), Antioxidant (INS 300) and Permitted Class II Preservatives (INS 211, INS 224), Natural Colour (INS 150d) and Added Flavours: Nature Identical Flavouring Substances (Apple)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906069691949",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

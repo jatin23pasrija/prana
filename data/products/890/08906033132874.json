@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906033132874",
+  "barcode_printed": "8906033132874",
+  "barcode_format": "EAN-13",
+  "name": "Cream",
+  "brand": "facemoist",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Allantoin, Aloe Vera, Peg-100 Stearate, Avobenzone, CCTG (Caprylic/Capric Triglycerides), Cetyl Alcohol, D-Panthanol, Dimethicone, Disodium Edetate, Glabridin (Licorice Extract), Glycerin, Glyceryl Monostearate, Grape Seed Oil, Isopropyl Myristate, Kokum Butter, Niacinamide, Octyl Methoxycinnamate, Olive Oil, Oxybenzone, Propylene Glycol, Prunus Amygdalus Dulcis Oil, Rice Bran Oil, Sepiplus 400, Sesaflash, Simmondsia Chinensis Seed Oil, Sodium Hyaluronate, Sodium PCA, Stearic Acid, Triticum Vulgare Germ Oil, Vitamin E Acetate Fragrance, Purified Water",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906033132874",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

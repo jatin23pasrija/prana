@@ -8,28 +8,13 @@
   "countries": [
     "IN"
   ],
-  "nutrition": [
-    {
-      "basis": "per_100g",
-      "values": {
-        "energy_kcal": 429.8,
-        "protein_g": 4.3,
-        "carbohydrate_g": 80.2,
-        "sugars_g": 36,
-        "fat_g": 10.2,
-        "saturated_fat_g": 4.7,
-        "trans_fat_g": 0,
-        "fibre_g": 3.2,
-        "sodium_mg": 49
-      }
-    }
-  ],
+  "ingredients_raw": "Sugar, Corn (33%), Butter, Edible Vegetable Oil (Rice Bran Oil), Milk Solids, Liquid Glucose, Maltodextrin, Coffee, Mineral Salt (1%), Emulsifier (INS 322 & INS 471), Raising Agent (INS 500(ii)), Rosemary Extract (INS 392), Contains Added Flavours (Natural and Nature Identical Flavouring Substances - Caramel & Cream)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8908005312567",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -42,13 +27,13 @@
       "source": "s1",
       "confidence": "medium"
     },
-    "nutrition": {
+    "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

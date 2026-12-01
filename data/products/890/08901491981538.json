@@ -5,30 +5,23 @@
   "barcode_format": "EAN-13",
   "name": "Lay’s Chile Limon",
   "brand": "lay-s",
+  "category": "chips",
   "countries": [
     "IN"
   ],
-  "nutrition": [
-    {
-      "basis": "per_100g",
-      "values": {
-        "energy_kcal": 535,
-        "protein_g": 6.4,
-        "carbohydrate_g": 52,
-        "sugars_g": 3.3,
-        "fat_g": 33.2,
-        "saturated_fat_g": 14.8,
-        "fibre_g": 0,
-        "sodium_mg": 990
-      }
+  "package": {
+    "quantity": {
+      "value": 25,
+      "unit": "g"
     }
-  ],
+  },
+  "ingredients_raw": "Potato (82%), Edible vegetable Oil, *Seasoning (Sugar, iodised Salt, Spics and Condiments, Maltodextrin, Flavour (Natural and Naure Identical Flavouring Substances), Lime Juice Powder, Eible Vegetable Oil (Sunflower Seed Oil), Flavour Enhaicers (627, 631)).",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901491981538",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -41,13 +34,21 @@
       "source": "s1",
       "confidence": "medium"
     },
-    "nutrition": {
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

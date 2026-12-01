@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106056084",
+  "barcode_printed": "8909106056084",
+  "barcode_format": "EAN-13",
+  "name": "Bright Beauty Light Crème Body Lotion",
+  "brand": "unilever",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "WATER, GLYCERIN, MINERAL OIL, STEARIC ACID, DIMETHICONE, ISOPROPYL MYRISTATE, C12-15 ALKYL BENZOATE, GLYCOL STEARATE & STEARAMIDE AMP, PEG-100 STEARATE, NIACINAMIDE, SODIUM PCA, TOCOPHERYL ACETATE, SODIUM ASCORBYL PHOSPHATE, PETROLATUM, GLYCERYL STEARATE, PHENOXYETHANOL, CETYL ALCOHOL, METHYL PARABEN, CARBOMER, TRIETHANOLAMINE, TITANIUM DIOXIDE, PROPYL PARABEN, XANTHAN GUM, DISODIUM EDTA, FRAGRANCE, ALPHA-ISOMETHYL IONONE, BENZYL ALCOHOL, BENZYL SALICYLATE, CITRONELLOL, EUGENOL, GERANIOL, HEXYL CINNAMAL, LIMONENE, LINALOOL",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106056084",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

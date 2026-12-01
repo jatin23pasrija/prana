@@ -7,12 +7,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Refined Wheat Flour (Maida), Milk Solids, Iodised Salt, Hydrolyzed Vegetable Protein, Sugar, Vegetable Fat Powder, Milk, Dehydrated Broccoli (2.6%), Dehydrated Vegetables (Onion (2.4%), Leeks (1.4%), Dehydrated Cabbage, Hydrogenated Palm Oil, Flavours - Nature Identical Flavouring Substances and Natural (Garlic) Flavouring Substances, Condiments (Black Pepper (0.4%)), Food Colour - 141(ii)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8909106035256",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +21,14 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

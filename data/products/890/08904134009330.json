@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904134009330",
+  "barcode_printed": "8904134009330",
+  "barcode_format": "EAN-13",
+  "name": "Organic Rosemary Lavender Healthy Hair Oil",
+  "brand": "soulflower",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Castor (Ricinus Communis Seed) Oil, Sesame (Sesamum Indicum Seed) Oil, Coconut (Cocos Nucifera) Oil, Rosemary (Rosmarinus Officinalis) Essential Oil, Olive (Olea Europaea) Oil, Almond (Prunus Amygdalus Dulcis) Oil, Lavender (Lavandula Angustifolia) Oil, Jojoba (Simmondsia Chinensis) Oil, Juniper (Juniperus Communis) Oil, Vitamin E (Tocopherol)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904134009330",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

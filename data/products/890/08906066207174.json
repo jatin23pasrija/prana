@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906066207174",
+  "barcode_printed": "8906066207174",
+  "barcode_format": "EAN-13",
+  "name": "Schezwan Chilli Garlic Sauce",
+  "brand": "keya",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, Refined Sunflower Oil, Garlic (5%), Ginger, Chilli (4%), Onion, Iodized Salt, Sugar, Starch, Spices (White Pepper, Sichuan Pepper), Thickener (INS1422), Soya Sauce Powder (Soya bean (12%), Wheat, Iodized Salt), Celery, Paprika (INS160c) Flavour Enhancers (INS627, INS631), Acidifying Agent (INS260), Preservative (INS211), Stabilizer (INS415).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906066207174",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

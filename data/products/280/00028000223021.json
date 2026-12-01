@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "00028000223021",
+  "barcode_printed": "0028000223021",
+  "barcode_format": "EAN-13",
+  "name": "Indian Classic Masala Noodles",
+  "brand": "maggi",
+  "category": "noodles",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "ENRICHED FLOUR (WHEAT FLOUR. MIACIN. REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN. FOLIC ACID), VEGETABLE ONL (PALM AND/OR SUNFLOWER OIL), SALI. 2% OR LESS OF POTASSIUM CARBONATE, SODIUM TRIPOLYPHOSPHATE, GUAR GUM, SODIUM CARBONATE, MIXED TOCOPHEROLS (TO PRESERVE FRESHIESS). SEASONING INGREDIENTS: SUGAR. SALT SPICE, ONION POWDER, POTASSIUM SALT. YEAST EXTRACT GARLIC POWDER. 2% OR LESS OF CHILI POWDER, CUMIN. CORIANDER, TURMERIC (COLOR), CITRIC ACID. NATURAL FLAVOR, CARAMEL COLOR, RED BELL PEPPER POWDER, DISODIUM GUANYLATE. DISODIUM INOSIWATE® CONTAINS: WHEAT.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0028000223021",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

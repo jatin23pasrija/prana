@@ -4,15 +4,17 @@
   "barcode_printed": "8901063142893",
   "barcode_format": "EAN-13",
   "name": "Nutri choice orange 67g",
+  "brand": "britannia",
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Cereal Products (62.7%) [Wheat Flour (Atta) (30.9%), Millet Flours (15.4%) (Jowar Flour, Foxtail Millet Flour & Ragi Flour), Rolled Oats (14%), Wheat Bran & Oat Fibre], Refined Palm Oil, Sugar Crystal, Almonds (2.4%), Raisins, Orange Fruit Cut (2.4%) [Orange Peel, Sugar, Acidity Regulator (330) & Preservative (202)], Liquid Glucose, Milk Products [Milk Solids & Butter], Maltodextrin, Raising Agents [500(ii), 503(ii) & 450(i)], Invert Sugar Syrup, Emulsifiers [322(i), 471 & 472e], Iodised Salt, Natural & Nature Identical Flavouring Substances, Orange Powder (0.1%) and Colour [150d]",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901063142893",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +22,18 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

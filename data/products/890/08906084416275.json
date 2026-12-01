@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906084416275",
+  "barcode_printed": "8906084416275",
+  "barcode_format": "EAN-13",
+  "name": "Masala Cashews",
+  "brand": "m-o-m",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Cashew (88%), Refined Vegetable Oil (Cotton Seed Oil), Mixed Spices & Herbs (2.38%) (Black Pepper, Black Salt, Chilli, Pudinah, Cumin, Ginger, White Pepper, Nutmeg, Green Cardamom, Hing, Star Anise), Refined Wheat Flour, Dry Mango Powder, Salt, Sugar, Acidity Regulator (INS330), Natural and Nature Identical Flavouring Substances, Paprika Extract (INS 160c)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906084416275",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

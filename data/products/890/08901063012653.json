@@ -4,15 +4,17 @@
   "barcode_printed": "8901063012653",
   "barcode_format": "EAN-13",
   "name": "BRITANNIA Milk Bikis Cassic",
+  "brand": "britannia",
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Refined Wheat Flour (Maida) (61%), Sugar, Refined Palm Oil, Milk Solids (2.6%), Butter, Invert Sugar Syrup, Raising Agents [500(ii) & 503(ii)], Iodised Salt And Emulsifiers [322(i), 471 & 481 (i)].",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901063012653",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +22,18 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

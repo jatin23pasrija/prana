@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906174470101",
+  "barcode_printed": "8906174470101",
+  "barcode_format": "EAN-13",
+  "name": "Ragi Jaggery Biscuits",
+  "brand": "nutriwala",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Whole Ragi Flour (31.67%), Whole Wheat Flour (Atta) (25.33%), Edible Vegetable Fat, Jaggery, Skimmed Milk Powder, Liquid Glucose, Micronutrient Premix (Calcium and Vitamin D), Emulsifiers (INS 471, INS 322), Raising Agents (INS 500(ii), INS 503(ii)), Iodized Salt, Guar Gum (INS 412), Sweetener (INS 955)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906174470101",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

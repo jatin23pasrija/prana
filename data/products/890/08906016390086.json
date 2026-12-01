@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08906016390086",
+  "barcode_printed": "8906016390086",
+  "barcode_format": "EAN-13",
+  "name": "Three Berries Jam",
+  "brand": "pure-berry-s",
+  "category": "jam",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 400,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Sugar, Strawberry Fruit (15%), Raspberry Fruit (15%), Mulberry Fruit (15%), Water, Thickening Agent (E440), Acidity Regulator (E330), Added Flavouring Substances (Natural Identical, Strawberry, Raspberry, Mulberry), Permitted Class II Preservative (E211), No Added Colour",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906016390086",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

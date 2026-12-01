@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906158240041",
+  "barcode_printed": "8906158240041",
+  "barcode_format": "EAN-13",
+  "name": "Brown Bread",
+  "brand": "maharaja",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 400,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Atta, Malt Product, Gluten, Sugar, Yeast, Salt (Iodised), Edible Vegetable Oil, Preservative-282, Soya Flour, Emulsifier-471, Acid Regulator-260, Antioxidant-300, Improver-1100",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906158240041",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

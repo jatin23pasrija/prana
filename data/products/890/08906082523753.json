@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906082523753",
+  "barcode_printed": "8906082523753",
+  "barcode_format": "EAN-13",
+  "name": "Aloe Vera Gel",
+  "brand": "kapiva",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 500,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "EACH 5G CONTAINS: KUMARI/ALOE VERA (ALOE BARBADENSIS) LF. AQ. EXT. 250MG, PRESERVATIVE: PHENOXYETHANOL & ETHYLHEXYLGLYCERIN, COLOR: C.I. 19140 & C.I. 42090 AND ADDED FRAGRANCE.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906082523753",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

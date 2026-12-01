@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906082572515",
+  "barcode_printed": "8906082572515",
+  "barcode_format": "EAN-13",
+  "name": "Nacho Crisps",
+  "brand": "cornitos",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Corn (70%), Edible Vegetable Oil (Corn Oil), Sugar, Iodized Salt, Acidity Regulator (INS 260, INS 330, INS 296, INS 334), Mixed Spices (Red Chilli (0.9%), Black Pepper) Dehydrated Vegetables (Garlic, Onion), Flavour Enhancer (INS 627, INS 631), Spice Extract, Anticaking Agent (INS 551).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906082572515",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

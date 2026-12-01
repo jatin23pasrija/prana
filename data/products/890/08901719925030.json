@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901719925030",
+  "barcode_printed": "8901719925030",
+  "barcode_format": "EAN-13",
+  "name": "SODA CRACKER",
+  "brand": "parle",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "WHEAT FLOUR, PALM KERNEL OIL, HYDROGENATED VEGETABLE OIL, RAISING AGENTS (AMMONIUM BICARBONATE [E 503(ii)], SODIUM BICARBONATE [E 500(ii)], YEAST, SALT, WHEY POWDER, ACIDITY REGULATORS [E 270, E 330], SODIUM METABISULPHITE [E 223], EMULSIFIER OF VEGETABLE ORIGIN (DI-ACETYL TARTARIC ACID ESTERS OF MONO AND DI-GLYCERIDES [E 472e]), ARTIFICIAL BUTTER FLAVOUR AND PAPAIN.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901719925030",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

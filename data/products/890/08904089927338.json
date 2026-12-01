@@ -3,17 +3,24 @@
   "gtin": "08904089927338",
   "barcode_printed": "8904089927338",
   "barcode_format": "EAN-13",
-  "name": "Badam milk",
+  "name": "Livo Badam Milk",
   "brand": "heritage",
   "countries": [
     "IN"
   ],
+  "package": {
+    "quantity": {
+      "value": 180,
+      "unit": "ml"
+    }
+  },
+  "ingredients_raw": "Double Toned Milk, Sugar, Artificial (Badam, Vanilla, Laddoo) Flavouring Substances, Food Colors (INS 102, INS 110), Vitamin A (Palmitate) & Vitamin D (Ergocalciferol). Allergen Information: Contains Milk.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8904089927338",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -25,10 +32,18 @@
     "brand": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

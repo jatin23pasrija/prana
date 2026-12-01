@@ -7,12 +7,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Soya Grits (50%), Refined Palmolein Oil, Tapioca Starch, Rice Flour, Black Lentil Flour, Salt, Chilli Powder, Cumin, Turmeric, Mango Powder, Onion, Garlic, Coriander Powder, Clove, Ginger, Star Anise, Cinnamon, Acidity Regulator (Citric Acid), Asafoetida, Tomato Powder, Maltodextrin, Flavour Enhancer (621), Disodium Inosinate (631), Disodium Guanylate (627), Natural Identical Flavouring Substances (Fried Onion, Garlic, Tomato)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8904067708836",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +21,14 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }
