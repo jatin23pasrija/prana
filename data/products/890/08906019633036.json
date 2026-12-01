@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906019633036",
+  "barcode_printed": "8906019633036",
+  "barcode_format": "EAN-13",
+  "name": "One2three",
+  "category": "noodles",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Of Instant Noodle: Refined wheat flour (Maida), Palmolein oil, Edible common salt, Acidity regulators [INS 500(i), INS 451(i), INS 501(i)]. Ingredients Of Chatpat Noodle Masala: Mixed spices (34.3%) [Onion powder, Chilli, Coriander, Cumin (Jeera), Turmeric, Garlic powder, Fenugreek, Black pepper, Clove, Asafoetida], Edible common salt, Sugar, Corn starch, Palmolein oil, Yeast extract powder, Hydrolysed vegetable protein (Soya), Flavour enhancers (INS 621, INS 635), Acidity regulators [Citric acid (INS 330), Malic acid (INS 296)], Added nature-identical flavoring substances. Allergen Advice: Contains Wheat Gluten and Soya. May contain traces of Mustard and Milk solids.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906019633036",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

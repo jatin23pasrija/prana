@@ -3,16 +3,24 @@
   "gtin": "08906035750373",
   "barcode_printed": "8906035750373",
   "barcode_format": "EAN-13",
-  "name": "bhakarwadi",
+  "name": "bakarwadi",
+  "brand": "kaka-halwai-sweet-center",
   "countries": [
     "IN"
   ],
+  "package": {
+    "quantity": {
+      "value": 200,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Bengal Gram Flour (Besan), Refined Wheat Flour, Refined Cottonseed Oil, Sugar, Dessicated Coconut, Green Chilli, Mint Leaves, Coriander Leaves, Tamarind, iodized Salt, Mixed Spices. Allergns: Contain Wheat. Made in Facility that processes Treenut, Sesame Seed, Mustard Seed, Soya, Milk, and Gluten.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906035750373",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +28,22 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

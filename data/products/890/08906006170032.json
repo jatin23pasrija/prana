@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08906006170032",
+  "barcode_printed": "8906006170032",
+  "barcode_format": "EAN-13",
+  "name": "Puffs Cocktail",
+  "brand": "o-yes",
+  "category": "namkeen",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Rice Meal (Rice) (76%), &quot;Seasoning (10%) - {-Spices & Condiments, lodized Saft, Refined Sugar, Black Salt Powder, Acidity Regulator (INS330 Anticaking Agent (INS551), Flavour Enhancer 627, INS631), Contains Added Flavours (Nature Identical Flavouring Substances), Maltodextrin Edible Vegetable Oil (Refined Palmolein Oil (8%)}, Pulses (Moong Dal4% and Corn Meal (2%)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906006170032",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

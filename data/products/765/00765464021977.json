@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00765464021977",
+  "barcode_printed": "0765464021977",
+  "barcode_format": "EAN-13",
+  "name": "Chocolate Almond Spread",
+  "brand": "gladful",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Organic jaggery, Groundnut Oil, Roasted Almonds & Almond Flakes, Milk Powder, Cocoa Powder, Emulsifier (Sunflower Lecithin)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0765464021977",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909081013089",
+  "barcode_printed": "8909081013089",
+  "barcode_format": "EAN-13",
+  "name": "Farmlite Sugar Free Hazelnut & Oat Cookies",
+  "brand": "sunfeast",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Refined Wheat Flour (Maida), Edible Vegetable Oil (Palm Oil), Maltitol, Rolled Oats (5%), Hazelnut Paste (4%), Milk Solids, Raising Agents (503(ii), 500(ii)), Salt, Emulsifier (322(i) (Soy Lecithin)), Artificial Sweetener (955), Nature Identical and Artificial Flavouring Substances (Hazelnut, Vanilla)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909081013089",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

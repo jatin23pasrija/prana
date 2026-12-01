@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "09555194412951",
+  "barcode_printed": "9555194412951",
+  "barcode_format": "EAN-13",
+  "name": "Chocobites",
+  "brand": "o-t",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 120,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Wheat Flour, Chocolate Cream, Sugar, Shortening, Vegetable Oil, Egg, Maltitol, Milk Powder, Salt, Contains Permitted Leavening Agent (E500ii), Contains Permitted Flavouring (Butter Flavour).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/9555194412951",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

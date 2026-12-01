@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909081003073",
+  "barcode_printed": "8909081003073",
+  "barcode_format": "EAN-13",
+  "name": "Tedhe Medhe Xtraa Teekha",
+  "brand": "bingo",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Cereals and Pulses Mix (Rice Grits, Degermed Corn Grits, Bengal Gram Grits, Pea Grits), Edible Vegetable Oil and Seasoning (Sugar, Iodized Salt, Red Chilli Powder (1.6%), Maltodextrin, Onion Powder, Garlic Powder, Milk Solids, Tomato Powder, Acidity Regulators (Citric Acid, Tartaric Acid), Natural Flavouring Substances, Natural Flavouring Substances, Hydrolyzed Vegetable Protein, Flavour Enhancer (635), Ginger Powder, Identical Flavouring Substances)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909081003073",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906147701218",
+  "barcode_printed": "8906147701218",
+  "barcode_format": "EAN-13",
+  "name": "Vitamin C + E Super Bright Gel Face Wash",
+  "brand": "dot-key",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Aqua, Cocamidopropyl Betaine, Decyl Glucoside, Glycerin, Disodium Cocoyl Glutamate, Triethanolamine, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Xanthan Gum, PEG-40 Hydrogenated Castor Oil, Niacinamide, Citric Acid, Mentha Arvensis (Menthol), Sodium Ascorbyl Phosphate, Mentha Piperita (Peppermint) Oil, Panthenol, Glyceryl (and) Water (and) Citrus Reticulata (Mandarin Orange) Fruit Extract (and) Citrus Aurantium Dulcis (Orange) Fruit Extract, Tocopheryl Acetate, Benzyl Alcohol (and) Ethylhexylglycerin (and) Tocopherol, Fragrance, CI 19140",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906147701218",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

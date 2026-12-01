@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "07622802224212",
+  "barcode_printed": "7622802224212",
+  "barcode_format": "EAN-13",
+  "name": "BTS",
+  "brand": "oreo",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Refined Wheat Flour (47%), Sugar, Palm Oil, Cocoa Solids, Leavening Agents (500(ii), 503(ii)), Invert Sugar Syrup, Emulsifiers (322, 476), Salt, Raising Agents (503(ii), 500(ii)), Acidity Regulator (270), Flavouring",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/7622802224212",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08906140100568",
+  "barcode_printed": "8906140100568",
+  "barcode_format": "EAN-13",
+  "name": "Kids Gummy",
+  "brand": "sapient",
+  "category": "candy",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Corn Syrup, Sugar, Water, Gelling Agents (INS 440, 418, 407), Acidity Regulators (330 & 331iii), DHA, Lutein 20%, Orange Flavour and Food Colour: Paprika (160c), Vitamin A, Zeaxanthin 10%, Natural Sweetener Stevia",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906140100568",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

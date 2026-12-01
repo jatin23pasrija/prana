@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08801043055154",
+  "barcode_printed": "8801043055154",
+  "barcode_format": "EAN-13",
+  "name": "Shin Kimchi Instant Noodles",
+  "brand": "nongshim",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Noodles: Refined wheat flour, potato starch, Vegetable Oil (Palm), salt, mineral salts (INS339(ii), INS452(i), INS500(ii)), INS501(i), colour (INS160a(i)), Soup Base: Seasoning (hydrolyzed vegetable protein (soy, wheat), maltodextrin, salt, yeast extract, soybean, refined wheat flour, soy sauce, Vegetable oil (Soy), garlic, chili, sugar, spices (maltodextrin, garlic, glucose, ginger, salt, red pepper, corn flour), chili extract, Vegetable oil (Soy), flavor enhancers (INS621, INS627, INS631), thickeners (INS412), acidifier (INS330), Color (INS160c)), Flakes: Dried kimchi flake (Chinese cabbage (40.73%), garlic (2.61%), red pepper (2.61%), ginger (0.27%)), dried cabbage (37.5%), dried bok choy (12.5%))",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8801043055154",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

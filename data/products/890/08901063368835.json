@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901063368835",
+  "barcode_printed": "8901063368835",
+  "barcode_format": "EAN-13",
+  "name": "Fudge It Choco Brownie",
+  "brand": "britannia",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Refined Wheat Flour (Maida), Refined Palmolein Oil, Milk Choco Chips (8%) (Sugar, Vanaspati, Milk Solids, Cocoa Solids, Hydrogenated Vegetable Fat, Emulsifiers (322(i)), Nature Identical Flavouring Substances, Cocoa Solids (3.8%), Milk Products (Whey Protein Concentrate), High Maltose Syrup, Liquid Glucose, Emulsifiers (471, 491, 322(i)), Iodized Salt, Artificial (Chocolate & Vanilla) and Natural Flavouring Substances, Colour (150d), Preservatives (202, 282) Stabilizer (415), Acidity Regulator (330), Baking Powder, Dextrose",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901063368835",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

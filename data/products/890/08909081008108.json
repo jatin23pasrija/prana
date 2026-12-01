@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909081008108",
+  "barcode_printed": "8909081008108",
+  "barcode_format": "EAN-13",
+  "name": "Knockin' Korean",
+  "brand": "bingo",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Potato (87.2%), Edible Vegetable Oil, Seasoning (Sugar, Spices and Condiments (Red Chilli Powder, Garlic Powder, Red Chilli Extract, Onion Powder, Ginger Powder), Iodised Salt, Natural Identical Flavouring Substances, Modified Starch, Hydrolysed Groundnut Protein, Acidity Regulators (Citric Acid, Lactic Acid), Flavour Enhancers (Monosodium Glutamate, Disodium 5'-ribonucleotides), Natural Flavours and Natural Flavouring Substances, Flavour Enhancer (635) and Anticaking Agent (551)), Iodized Salt",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909081008108",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

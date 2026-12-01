@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "04005292006804",
+  "barcode_printed": "4005292006804",
+  "barcode_format": "EAN-13",
+  "name": "Wonder Woman Strawberry Mints",
+  "brand": "impact-mints",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 16,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Sorbitol (INS420), Citric Acid (INS330), Flavouring, Magnesium Stearate (INS470iii), Aspartame (INS951), Vegetable Gums (INS414), Palm, Cochineal Extract (INS120)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/4005292006804",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

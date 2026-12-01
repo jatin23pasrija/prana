@@ -9,26 +9,13 @@
   "countries": [
     "IN"
   ],
-  "nutrition": [
-    {
-      "basis": "per_100g",
-      "values": {
-        "energy_kcal": 499,
-        "protein_g": 7.1,
-        "carbohydrate_g": 65.1,
-        "sugars_g": 4.5,
-        "fat_g": 23.4,
-        "saturated_fat_g": 9,
-        "sodium_mg": 605
-      }
-    }
-  ],
+  "ingredients_raw": "Corn (78%), Edible Vegetable Oil*, Seasoning (Maltodextrin, Milk Solids, Spices and Condiments, Sugar, Iodised Salt, Cheese Powder (0.4%), Milk and Cream Powder and Cheese, Hydrolysed Vegetable Protein, Flavour (Natural and Nature Identical Flavouring Substances), Acidity Regulators (262(ii), 330), Dehydrated Tomato Powder, Dehydrated Herb (Parsley), Flavour Enhancers (627, 631), Yeast Extract)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901491990219",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -45,13 +32,13 @@
       "source": "s1",
       "confidence": "medium"
     },
-    "nutrition": {
+    "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

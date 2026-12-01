@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906157330354",
+  "barcode_printed": "8906157330354",
+  "barcode_format": "EAN-13",
+  "name": "Peri Peri Potato Salli",
+  "brand": "bombay-sweet-shop",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 90,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Potato Salli (49%) (Potato, Edible Vegetable Oil (Sunflower Oil), Salt), Cashew Nut, Peanut, Edible Vegetable Oil (Sunflower Oil), Peri Peri Masala (3%) (Red Chilli Powder, Dehydrated Garlic, Starch, Edible Vegetable Oil (Sunflower Oil), Salt, Acidity Regulator (INS330), Anti-Caking Agent (INS551), Natural Identical Flavour, Sugar, Red Chilli Flakes), Curry Leaves, Thickener (INS412)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906157330354",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

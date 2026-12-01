@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08964004770975",
+  "barcode_printed": "8964004770975",
+  "barcode_format": "EAN-13",
+  "name": "Chocolate Donut Rings",
+  "brand": "smilo",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wheat Flour, Sugar, Eggs, Sunflower Oil, Whey Powder (Milk), High Fructose Syrup, Glucose Syrup, Humectants (Glycerin, Sorbitol E420, Propylene Glycol E1520), Coating (Cocoa Butter Substitute, Sugar, Cocoa Powder, Whey Powder (Milk), Emulsifiers (Soy Lecithin E322, Polyglycerol Polyricinoleate E476), Artificial Flavor (Vanilla)), Glucose Syrup, Whey Powder (Milk), Emulsifiers (Soy Lecithin E322, Mono and Diglycerides E471), Salt, Preservative (Potassium Sorbate E202), Acidity Regulator (Citric Acid E330), Stabilizer (Xanthan Gum E415), Food Color (Titanium Dioxide E171), Artificial Flavor (Vanilla), Decor Vermicelli (Sugar, Corn Flour, Gum Arabic E414, Carnauba Wax E903, Artificial Flavor (Vanilla) and Food Colors (Tartrazine E102, Titanium Dioxide E171, Allura Red E129, Brilliant Blue E133, Sunset Yellow E110)), Emulsifier (Mono and Diglycerides E471), Salt, Raising Agents (Sodium Acid Pyrophosphate E450, Sodium Bicarbonate E500), Preservative (Potassium Sorbate E202), Acidity Regulator (Citric Acid E330), Stabilizer (Xanthan Gum E415), Artificial Flavor (Vanilla)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8964004770975",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

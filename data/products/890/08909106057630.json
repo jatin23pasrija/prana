@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106057630",
+  "barcode_printed": "8909106057630",
+  "barcode_format": "EAN-13",
+  "name": "Dreamflower Pink Lily",
+  "brand": "unilever",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Talc, Calcium Carbonate, Kaolin, Mica, Calcium Silicate, Fragrance, Dipropylene Glycol, Citronellol, Geraniol, Citral, Benzyl Alcohol, Benzyl Salicylate, Benzyl Benzoate, Limonene, Linalool, Eugenol, Hexyl Cinnamal, Isoeugenol",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106057630",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901012102718",
+  "barcode_printed": "8901012102718",
+  "barcode_format": "EAN-13",
+  "name": "Hydration Drink Orange",
+  "brand": "erzl",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, Orange Juice (reconstituted) 10%, Dextrose, Hydration Salts 0.7% (Sodium Citrate, Sodium Chloride, Potassium Chloride), Acidity Regulator (INS 330) (Citric Acid), Added Orange Flavours (Natural & Artificial Flavouring Substances), Sweetener (INS 955)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901012102718",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

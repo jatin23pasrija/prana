@@ -4,16 +4,18 @@
   "barcode_printed": "8904132976368",
   "barcode_format": "EAN-13",
   "name": "campa energy drink",
-  "category": "energy-drink",
+  "brand": "campa",
+  "category": "soft-drink",
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330, 331), TAURINE (360 mg/100 ml), CAFFEINE (30 mg/100 ml), VITAMINS (NIACIN, PANTOTHENIC ACID (2mg/ 100 ml), B6, B2, B12), PRESERVATIVE (211), COLOUR (150d), NATURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES (MIXED BERRY)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8904132976368",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -22,13 +24,21 @@
       "source": "s1",
       "confidence": "medium"
     },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
     "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08908022121173",
+  "barcode_printed": "8908022121173",
+  "barcode_format": "EAN-13",
+  "name": "Cookies",
+  "brand": "monginis",
+  "category": "biscuits",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 180,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Wheat Flour ( 40% ), Sugar (18%), Butter, Hydrogenated Vegetable Fat, Desiccated coconut powder, oats, Milk & Honey (1.91%), Leavening agent s[INS 500(1)], iodized Salt.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908022121173",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

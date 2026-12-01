@@ -3,16 +3,24 @@
   "gtin": "08901725004927",
   "barcode_printed": "8901725004927",
   "barcode_format": "EAN-13",
-  "name": "Bingo",
+  "name": "Nachos Cheese Flavour",
+  "brand": "bingo",
   "countries": [
     "IN"
   ],
+  "package": {
+    "quantity": {
+      "value": 72,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "DEGERMED CORN GRITS, *EDIBLE VEGETABLE OIL, SUGAR, IODIZED SALT, MALTODEXTRIN, MILK SOLIDS, CHEESE POWDER (0.5%), ONION POWDER, HYDROLYZED VEGETABLE PROTEIN, GARLIC POWDER, #SPICES AND CONDIMENTS, NATURE IDENTICAL FLAVOURING SUBSTANCES, FLAVOUR ENHANCERS (508, 635), NATURAL FLAVOURS AND NATURAL FLAVOURING SUBSTANCES, TOMATO POWDER, YEAST EXTRACT AND ACIDITY REGULATOR (CITRIC ACID). *TO KNOW THE SPECIFIC TYPE OF OIL USED, MATCH THE SYMBOL (^ OR ^^) WITH THE LAST CHARACTER OF BATCH NUMBER WHEREIN ^ DENOTES REFINED PALMOLEIN AND ^^ DENOTES REFINED RICE BRAN OIL. #USED AS FLAVOURING AGENTS. CONTAINS MILK, SOY. MAY CONTAIN WHEAT, BARLEY.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901725004927",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +28,22 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

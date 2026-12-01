@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908008742194",
+  "barcode_printed": "8908008742194",
+  "barcode_format": "EAN-13",
+  "name": "Kavachprash",
+  "brand": "on-on",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Each 100g prepared from: Amla (Emblica officinalis) (Fr.) 93.05g, Ghee (Cow's) 0.84g, Desi honey (Bee) 0.84g, Vanshlochan (Bambusa arundinacea) (Exd.) 0.84g, Pippali (Piper longum) (Fr.) 0.42g, Dalchini (Cinnamomum zeylanicum) (St. Bk.) 0.42g, Tejpatra (Cinnamomum tamala) (Lf.) 0.42g, Elaichi (Elettaria cardamomum) (Sd.) 0.42g, Nagkesar (Mesua ferrea) (Stmn.) 0.42g, Kesar (Crocus sativus) (Stg.) 0.42g, Sodium Benzoate 0.10g, Permitted Class II Preservative",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908008742194",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

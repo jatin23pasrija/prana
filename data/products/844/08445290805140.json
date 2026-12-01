@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08445290805140",
+  "barcode_printed": "8445290805140",
+  "barcode_format": "EAN-13",
+  "name": "Fullkorns-Gröt",
+  "brand": "nestle",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Fullkornshavremel (23,9%), delvis hydrolysert hvetemel (21,7%), skummetmelkpulver, helmelkpulver, rugmel (5,9%), maistiber (4,9%), maltmel (3,5%), solsikkeolje, vegetabilske oljer (rapsolje, solsikkeolje), mango (3,2%), eplebiter (2,8%), appelsinflakes (2,1%), inulin, mineraler (kalsium, sink, jod) og vitaminer (A, D, E, C, K, tiamin, niacin, pantotensyre), antioksidant (tokoferol), fullkorn 29%, melk 26%",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8445290805140",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

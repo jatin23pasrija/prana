@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "00602835462925",
+  "barcode_printed": "0602835462925",
+  "barcode_format": "EAN-13",
+  "name": "Pillow follow chocolate",
+  "brand": "english-batter",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 35,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Sugar, Refined Wheat Flour (Maida), Refined Palmoline Oil, Milk Solids Cocoa Solids, Maltodextrin, Emulsifier (322(i)), Artificial Flavouring Substances Chocolate & Vanilla. (Number in brackets as per International Numbering System) Allergen Information - Contains Milk & Soy.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0602835462925",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

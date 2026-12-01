@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906157900779",
+  "barcode_printed": "8906157900779",
+  "barcode_format": "EAN-13",
+  "name": "Anti-Hair Fall Shampoo",
+  "brand": "bare-anatomy",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Purified Water, Sodium Cocoyl Isethionate, Sodium Methyl Cocoyl Taurate, Cocamidopropyl Betaine, Glycerin, Dimethiconol, Acrylates Copolymer, Cocamide MEA, Perfume, Stearamidopropyl Dimethylamine, Glycol Stearate, Polyquaternium-73, TEA-Dodecylbenzenesulfonate, Guar Hydroxypropyltrimonium Chloride, Oryza Sativa Bran Extract, Mica, Rosmarinus Officinalis Leaf Extract, PEG-45M, Titanium Dioxide, Cocos Nucifera Fruit Powder, Aloe Barbadensis Leaf Powder, Tin Oxide, Butylene Glycol, Isoniacinamide, Adenosine, Cyclodextrin, Hydrogenated Castor Oil, Larch Europaea Wood Extract, Alginon, Sodium Metabisulfite, Oleanolic Acid, Biotinoyl Tripeptide-1, Zinc Chloride, Camellia Sinensis Leaf Extract, Phenoxyethanol, Citric Acid, Disodium EDTA, Linalool, Hexyl Cinnamic Aldehyde, Galaxolide",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906157900779",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

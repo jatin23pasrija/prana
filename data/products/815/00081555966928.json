@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00081555966928",
+  "barcode_printed": "0081555966928",
+  "barcode_format": "EAN-13",
+  "name": "Luminous Glow Skin Illuminator",
+  "brand": "l-a-girl",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water/Aqua, Dimethicone, Isododecane, Glycerin, Mica, PEG-10 Dimethicone, Cyclopentasiloxane, Dimethicone/Vinyl Dimethicone Crosspolymer, VP/Hexadecene Copolymer, Ethylhexylglycerin, Disteardimonium Hectorite, Caprylyl Glycol, Tocopherol, Panthenol, Disodium EDTA, Tin Oxide, May Contain / Peut Contenir: Titanium Dioxide (CI 77891), Iron Oxides (CI 77491, CI 77492, CI 77499)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0081555966928",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

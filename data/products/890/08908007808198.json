@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08908007808198",
+  "barcode_printed": "8908007808198",
+  "barcode_format": "EAN-13",
+  "name": "Rocs",
+  "brand": "liso",
+  "category": "chocolate",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 40,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Cereal center (28.60%*): Multigrain flour (51%*)(Rice flour, Corn flour, Wheat flour),Sugar, Palm Oil, Milk Solids and Emulsifier (INS 322), iodized Salt, Antioxidant (INS 320). Shell (71.4%) Sugar, Cocoa butter, Milk solids, Cocoa mass, Skimmed milk powder, Emulsifier (INS 322), Liquid glucose, Gum Arabic, Artificial flavour (vanilla) Permitted Synthetic Colour (INS 102,122,110,133,171) Glazing agent (INS 901,904) Allergen Declaration: Contains milk and soy Manufactured in a facility that handles nuts. CHOCOLATE INSIDE",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908007808198",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

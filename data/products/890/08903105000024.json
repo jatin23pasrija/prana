@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08903105000024",
+  "barcode_printed": "8903105000024",
+  "barcode_format": "EAN-13",
+  "name": "Shower Gel Brightening Skin",
+  "brand": "santoor",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, Sodium Laureth Sulphate, Cocamidopropyl Betaine, Glycerin, Cocamide MEA, Perfume, Disodium EDTA, BHT, Sodium Chloride, Methylchloroisothiazolinone & Methylisothiazolinone, Citric Acid, Marigold extract, Saffron extract, CI 16255, CI 45100",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8903105000024",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

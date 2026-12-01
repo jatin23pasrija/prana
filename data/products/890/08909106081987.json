@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106081987",
+  "barcode_printed": "8909106081987",
+  "barcode_format": "EAN-13",
+  "name": "Keratin Smooth+",
+  "brand": "tresemme",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, Sodium Laureth Sulfate, Dimethiconol and TEA-Dodecylbenzenesulfonate and Cocamidopropyl Betaine, Sodium Chloride, Fragrance, Amodimethicone and Cetrimonium Chloride and Trideceth-12, Sodium Benzoate, Citric Acid, Disodium EDTA, Guar Hydroxypropyltrimonium Chloride, PEG-45M, Phenoxyethanol, Hydrolyzed Keratin, Argania Spinosa Kernel Oil, Linalool, Hexyl Cinnamal, Limonene, Benzyl Salicylate, Geraniol, Alpha-Isomethyl Ionone, CI 19140, CI 15985",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106081987",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

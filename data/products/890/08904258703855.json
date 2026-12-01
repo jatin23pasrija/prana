@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904258703855",
+  "barcode_printed": "8904258703855",
+  "barcode_format": "EAN-13",
+  "name": "Vit-C Burst",
+  "brand": "raw-pressery",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "WATER, PINEAPPLE JUICE (20%), ORANGE JUICE (10%), KHANDSARI SUGAR, LEMON JUICE (1.5%), ACIDITY REGULATOR (INS 330), NATURAL FLAVORING SUBSTANCES, PECTIN, ANTIOXIDANTS [VITAMIN C – INS 300), INS 224], STEVIA",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904258703855",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

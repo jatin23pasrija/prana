@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904430204996",
+  "barcode_printed": "8904430204996",
+  "barcode_format": "EAN-13",
+  "name": "Rice Water & Niacinamide Simply Bright Face Wash",
+  "brand": "plum",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Aqua, Cocamidopropyl Betaine, Acrylates Copolymer, Coco Glucoside, Sodium Cocoyl Glycinate, Glycerin, Niacinamide, Triethanolamine, Rice Ferment Filtrate (Sake), Oryza Sativa (Rice) Extract, Capryloyl/Caproyl Methyl Glucamide, Phenoxyethanol, Ethylhexylglycerin, Olive Oil PEG-7 Esters, Styrene/Acrylates Copolymer, Disodium EDTA, Sodium Hyaluronate, Fragrance (IFRA-Certified), Panthenol, Butylene Glycol, Tocopheryl Acetate",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904430204996",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

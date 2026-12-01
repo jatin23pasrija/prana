@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08906020462342",
+  "barcode_printed": "8906020462342",
+  "barcode_format": "EAN-13",
+  "name": "Protein Bread",
+  "brand": "harvest-gold",
+  "category": "bread",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Whole Wheat Flour (Atta) (51.0%), Edible Protein (10.7%)= (Wheat gluten, Yeast Protein, Brown Rice Protein, solated Soy Protein, Pea Protein, MilkProtein Concentrate), Gluten, Sugar, Yeast, Edible Vegetable Oil (Refined Soybean Oll), iodized Salt, Milk Solids (1%), Preservatives (282, 200), Acidity Regulators (270, 330, 297, 341 (1)), Emulsifiers (472e), Malt product, Natural Flavouring substances, Antioxidant (300).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906020462342",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

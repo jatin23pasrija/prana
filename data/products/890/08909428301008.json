@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909428301008",
+  "barcode_printed": "8909428301008",
+  "barcode_format": "EAN-13",
+  "name": "Choco Hazelnut Spread",
+  "brand": "weme",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Edible Vegetable Oil (Refined (0.974, 1 Palmolein Oil), Milk Solids, Hazelnut Paste (7%), Maltodextrin, Added Se Mixed Millet Crispies (Jowar, Rice, Ragi), Cocoa Powder (5%), 413 mg Emulsifiers (INS 476 & 322), Edible Common Salt, Artificial (6.15%) Flavouring Substances (Hazelnut, Chocolate, Ethyl Vanillin).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909428301008",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

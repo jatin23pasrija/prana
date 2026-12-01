@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906108893792",
+  "barcode_printed": "8906108893792",
+  "barcode_format": "EAN-13",
+  "name": "Ghee Mysore Pak",
+  "brand": "go-desi",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Clarified Butter (Ghee) (19%), Sunflower Oil, Milk Solids, Gram Flour (Besan), Refined Wheat Flour (Maida), Cardamom Powder",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906108893792",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

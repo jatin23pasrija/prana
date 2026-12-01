@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906156489459",
+  "barcode_printed": "8906156489459",
+  "barcode_format": "EAN-13",
+  "name": "Meat Masala",
+  "brand": "khetika",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Coriander, Chilli, Turmeric, Cumin, Bay Leaves, Black Pepper, Dried Ginger, Taj Dalchini, Cloves, Fennel, Black Cardamom, Compounded Asafoetida, Rai Kuriya, Star Anise (Badiyan), Urad Dal, Chana Dal, Salt, Black Salt, Kachari, Dried Kasoori Methi, Poppy Seeds (Khas Khas), Dried Mlint Leaves",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906156489459",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

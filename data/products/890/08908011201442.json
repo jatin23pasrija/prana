@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908011201442",
+  "barcode_printed": "8908011201442",
+  "barcode_format": "EAN-13",
+  "name": "Waffle Chips Double Choco Drizzle",
+  "brand": "waffle-mill",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Choco drizzle (34%) [Sugar, Edible Vegetable Fat (Hydrogenated), Milk Solids, Cocoa Solids & Emulsifiers (INS322) Nature Identical Flavouring Substances - Vanillin], Refined Wheat Flour (Maida), Sugar, Cocoa Powder (5.3%), Refined Palmolein Oil, Corn Starch, Milk Solids, Iodized Salt, Emulsifier & Stabilizer (INS322, INS415), Baking Powder, Nature Identical Flavouring Substances - (Vanilla)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908011201442",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

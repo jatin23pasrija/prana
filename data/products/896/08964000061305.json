@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08964000061305",
+  "barcode_printed": "8964000061305",
+  "barcode_format": "EAN-13",
+  "name": "Mayo Garlic Sauce",
+  "brand": "young-s",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Vegetable Oil (soybean/canola), Water, Eggs, Sugar, Salt, Vinegar, Modified Food Starch (E1450), Milk Solids, Garlic, Acidity Regulator (Lactic Acid, Citric Acid), Stabilizer (Xanthan Gum), Spices (Mustard, White Pepper), Preservative (Potassium Sorbate), Natural Flavor, Sequestrant (Calcium Disodium EDTA), Food Color (Beta Carotene)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8964000061305",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

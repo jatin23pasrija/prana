@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901399007811",
+  "barcode_printed": "8901399007811",
+  "barcode_format": "EAN-13",
+  "name": "Skin Moisturising Sandal & Turmeric",
+  "brand": "santoor",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sodium Palmate, Sodium Palm Kernelate, Aqua, Titanium Dioxide, Perfume, Glycerin, Sodium Chloride, Tetrasodium EDTA, Etidronic Acid, Talc, Disodium Distyrylbiphenyl Disulfonate, Triclosan, Tetrasodium Etidronate, Sodium Hydroxide, Sodium Carbonate, Sodium Silicate, Citric Acid, Tetra Sodium EDTA, CI 45100, CI 11680",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901399007811",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

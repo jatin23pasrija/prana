@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906100591184",
+  "barcode_printed": "8906100591184",
+  "barcode_format": "EAN-13",
+  "name": "Jeera Masala Soda",
+  "brand": "flake",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Purified Water, Carbon Dioxide (E-290), Sugar, Sweetener (E-955), Contains Permitted Class II Preservative (E211), Stabilizers (E-415), Contains Natural Extract of Mixed Spices, Black Salt, Common Salt, Acidity Regulators (E-330, E-331), Contains Permitted Synthetic Food Colour (150d) and Added Flavour (Natural and Nature Identical Flavouring Substances)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906100591184",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

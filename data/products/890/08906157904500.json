@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906157904500",
+  "barcode_printed": "8906157904500",
+  "barcode_format": "EAN-13",
+  "name": "Oil & Acne Control Face Wash",
+  "brand": "chemist-at-play",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Purified Water, Cocamidopropyl Betaine, Sodium C14-16 alpha olefin sulfonate, Sorbitol, Sodium Salicylate, Glycerin, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Niacinamide, Zinc PCA, Propylene Glycol, Salicylic Acid, Azelaic Acid, Peg-40 Hydrogenated Castor Oil, Phenoxyethanol, Caprylyl/Capryl Glucoside, Sodium Methyl Cocoyl Taurate, Centella Asiatica (Cica) Extract, Salix Alba (Willow bark) Extract, Fragrance, Xanthan Gum, Disodium Cocoamphodiacetate, Sodium Cocoamphoacetate, Sodium Hydroxide, Propanediol, 1,2-Hexanediol, Hexyldecanol, Hydroxypropyl Cyclodextrin, Ceramide NP, Ceramide NS, Ceramide AS, Ceramide EOP, Ceramide NG, Disodium EDTA, Methyl Lactate",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906157904500",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

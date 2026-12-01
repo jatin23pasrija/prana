@@ -8,12 +8,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Quinoa (30%), Pearl millet (15%), Amaranth (14%), Seasoning mix [sugar, spices and condiments (peri peri seasoning (iodized salt, hydrolyzed vegetable protein (soy), maltodextrin, dehydrated garlic, starch, acidity regulator (INS 330), dehydrated onion, dehydrated tomato powder, yeast extract powder, anti-caking agent (INS 551), flavour enhancer (INS 635), edible vegetable oil (rice bran oil), added flavour (natural and nature identical flavouring substances (peri peri))], melon seeds (14%), flax seeds (10%), pumpkin seeds (10%), garlic (1%), onion (1%), lemon juice powder, soy sauce powder (soy), sodium acetate (INS 262(ii)), antioxidant (INS 300), disodium 5'-ribonucleotide (INS 635)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906013812185",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -25,10 +26,14 @@
     "brand": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }

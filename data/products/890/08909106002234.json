@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106002234",
+  "barcode_printed": "8909106002234",
+  "barcode_format": "EAN-13",
+  "name": "Keratin Smooth Shampoo & Conditioner",
+  "brand": "tresemme",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Shampoo: Aqua, Sodium Laureth Sulfate, Dimethiconol, Cocamidopropyl Betaine, Sodium Chloride, Perfume, Glycerin, Carbomer, Guar Hydroxypropyltrimonium Chloride, TEA-Dodecylbenzenesulfonate, Disodium EDTA, DMDM Hydantoin, Phenoxyethanol, Argania Spinosa Kernel Oil, Hydrolyzed Keratin, Linalool, Hexyl Cinnamal, Limonene, Butylphenyl Methylpropional, Benzyl Alcohol, Sodium Hydroxide, CI 15985, CI 19140, Conditioner: Aqua, Cetearyl Alcohol, Dimethiconol, Dipropylene Glycol, Behentrimonium Chloride, Perfume, Amodimethicone, Sodium Chloride, Disodium EDTA, Phenoxyethanol, PEG-7 Propylheptyl Ether, Argania Spinosa Kernel Oil, Hydrolyzed Keratin, Lactic Acid, Cetrimonium Chloride, Sodium Benzoate, Linalool, Hexyl Cinnamal, Limonene, Butylphenyl Methylpropional, Benzyl Alcohol, Sodium Hydroxide, CI 15985, CI 19140",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106002234",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

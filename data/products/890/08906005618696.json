@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906005618696",
+  "barcode_printed": "8906005618696",
+  "barcode_format": "EAN-13",
+  "name": "Mini Swiss Roll",
+  "brand": "winkies",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Refined Wheat Flour, Egg, Liquid Glucose, Invert Syrup, Edible Vegetable Oil (Palm), Cocoa Solids, Humectant (422), Emulsifiers (471, 477), Raising Agents (500(ii), 541), Salt, Stabilizer (415), Preservative (202), Milk Solids, Added Flavours (Nature Identical and Artificial Flavouring Substances), Contains Permitted Synthetic Food Colours (110, 129), Contains Added Flavours (Nature Identical and Artificial Flavouring Substances), Contains Wheat, Milk, Egg and Soy Ingredients",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906005618696",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

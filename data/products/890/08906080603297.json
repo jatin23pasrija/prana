@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906080603297",
+  "barcode_printed": "8906080603297",
+  "barcode_format": "EAN-13",
+  "name": "Swing Guava",
+  "brand": "paper-boat",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "WATER, GUAVA PUREE (14%) SUGAR, ACIDITY REGULATORS (CITRIC ACID TRISODIUM CITRATE), IODISED SALT, FLAVOURS (NATURE-IDENTICAL AND NATURAL FLAVOURING SUBSTANCES), STABILIZERS (418,466), PRESERVATIVES (202, 242), ANTIOXIDANT (300), FOOD COLOUR 160a AND VITAMIN D2.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906080603297",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

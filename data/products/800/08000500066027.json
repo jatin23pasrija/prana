@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08000500066027",
+  "barcode_printed": "8000500066027",
+  "barcode_format": "EAN-13",
+  "name": "kinder bueno",
+  "brand": "ferrero",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 43,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "MILK CHOCOLATE (31.5%) (SUGAR, COCOA BUTTER, COCOA MASS, SKIMMED MILK POWDER, ANHYDROUS MILK FAT, EMULSIFIER (LECITHIN-INS 322), NATURE-IDENTICAL FLAVOURING SUBSTANCE - VANILLIN), SUGAR, PALM OIL, REFINED WHEAT FLOUR (MAIDA), HAZELNUTS (10.8%), SKIMMED MILK POWDER (8.5%), WHOLE MILK POWDER (5.5%), DARK CHOCOLATE (SUGAR, COCOA MASS, COCOA BUTTER, EMULSIFIER (LECITHIN-INS 322), NATURE-IDENTICAL FLAVOURING SUBSTANCE-VANILLIN), LOW FAT COCOA POWDER, EMULSIFIER (LECITHIN INS 322), LEAVENING AGENT (INS 500(ii)), EDIBLE COMMON SALT, NATURE-IDENTICAL FLAVOURING SUBSTANCE-VANILLIN. ALLERGEN INFORMATION: Contains MILK, NUT, WHEAT, SOY.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8000500066027",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

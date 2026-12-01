@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08935374801378",
+  "barcode_printed": "8935374801378",
+  "barcode_format": "EAN-13",
+  "name": "Basil Seed Pear Beverage",
+  "brand": "nawon",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, Pear Juice (30%), Basil Seed (9%), Sugar, Citric Acid, Pear Flavour, Ascorbic Acid, Gellan Gum, Sodium Benzoate (E211), Sucralose (E955)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8935374801378",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

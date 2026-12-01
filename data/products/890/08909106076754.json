@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909106076754",
+  "barcode_printed": "8909106076754",
+  "barcode_format": "EAN-13",
+  "name": "Classic Malt Super Foods",
+  "brand": "horlicks",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Superfood blend (malted barley (extracted solids) (38%), wheat flour (27%), malted wheat (12%), malted barley (7%), milk solids, minerals (calcium carbonate, sodium chloride, magnesium carbonate, potassium chloride), vitamins (C, E, B1, B2, B3, B5, B6, B12, folic acid, D2), protein isolate, cocoa powder, iodised salt, nature identical flavouring substances, glucose syrup, caramel colour, emulsifier (E322), raising agent (E500(ii)), antioxidant (E306))",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909106076754",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

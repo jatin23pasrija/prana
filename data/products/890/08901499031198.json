@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901499031198",
+  "barcode_printed": "8901499031198",
+  "barcode_format": "EAN-13",
+  "name": "Multigrain Chocos Pops",
+  "brand": "kellogg-s",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Multigrain Flour Mix (67%) (Whole Wheat Flour (Atta) (54%), Rice Flour (5.5%), Jowar, Corn Flour, Oat Flour), Sugar, Cereal Extract, Minerals, Cocoa Solids (3.4%), Edible Vegetable Oil (Sunflower Oil), Malt Extract, Salt, Flavours (Artificial (Toffee) & Natural), Cocoa Mass, Raising Agent (INS 500(ii)), Salt Substitute (Potassium Chloride), Vitamins, Antioxidant (INS 307b)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901499031198",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

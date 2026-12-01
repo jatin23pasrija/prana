@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906156488261",
+  "barcode_printed": "8906156488261",
+  "barcode_format": "EAN-13",
+  "name": "Seeds Super Mix",
+  "brand": "khetika",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Watermelon seeds : 20%, Pumpkin seeds: 20%, Chia seeds: 20%, Sunflower seeds: 18%, Flax seeds : 12%, Sesame seeds : 10%",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906156488261",
+      "retrieved_at": "2026-12-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2026-12-01"
+  }
+}

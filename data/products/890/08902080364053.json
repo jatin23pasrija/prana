@@ -5,15 +5,17 @@
   "barcode_format": "EAN-13",
   "name": "Mountain Dew",
   "brand": "pepsico",
+  "category": "soft-drink",
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Carbonated Water, Sugar, Acidity Regulator (330), Natural Flavoring Substances, Preservative (211), Caffeine, Stabilizer (414), Antioxidant (300), Synthetic Food Color (102), Synthetic Food Color (110), Contains Non-Caloric Sweeteners (Aspartame, Acesulfame K), Contains Permitted Natural Colour (150d)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8902080364053",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2026-12-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -25,10 +27,18 @@
     "brand": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2026-12-01"
   }
 }
