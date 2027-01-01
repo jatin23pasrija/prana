@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909081015212",
+  "barcode_printed": "8909081015212",
+  "barcode_format": "EAN-13",
+  "name": "Bounce Elaichi Crème",
+  "brand": "sunfeast",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Refined Wheat Flour (Maida), Sugar, Refined Palm Oil, Invert Syrup, Starch, Liquid Glucose, Raising Agents (503(ii), 500(ii)), Salt, Emulsifiers (471, 322), Leavening Agents (500(ii), 503(ii)), Milk Solids, Artificial and Natural Flavouring Substances (Cardamom, Artificial Vanilla), Soy, Sulphite. May contain Milk.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909081015212",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

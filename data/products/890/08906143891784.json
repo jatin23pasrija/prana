@@ -5,6 +5,7 @@
   "barcode_format": "EAN-13",
   "name": "Pista Badaam Whey Protein",
   "brand": "the-whole-truth",
+  "category": "protein-supplement",
   "countries": [
     "IN"
   ],
@@ -14,13 +15,13 @@
       "unit": "g"
     }
   },
-  "ingredients_raw": "Whey protein blend 78.0% (instantised with sunflower lecithin) whey protein isolate 56.0% whey protein concentrate 22.0% whole milk powder 7.6% dates pistachio almonds bromelain 5.0% 4.0% 4.0% 0.5% cardamom 0.4% curcumin 0.3% monk fruit 0.2%",
+  "ingredients_raw": "Whey protein blend 78.0% (instantised with sunflower lecithin) ,whey protein isolate 56.0%, whey protein concentrate 22.0%, whole milk powder 7.6% ,dates 5.0%,pistachio 4.0%, almonds 4.0%. bromelain 0.5%, cardamom 0.4%, curcumin 0.3%, monk fruit 0.2%",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906143891784",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -30,6 +31,10 @@
       "confidence": "medium"
     },
     "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
       "source": "s1",
       "confidence": "medium"
     },
@@ -44,6 +49,6 @@
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906065795221",
+  "barcode_printed": "8906065795221",
+  "barcode_format": "EAN-13",
+  "name": "White bread",
+  "brand": "all-time",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 305,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Wheat, flour, sugar, edible vegetable fat (hydrogenated oils), bread improver, iodized salt, yeast, edible vegetable oil(palmolein oil), calcium propionate(INS 282)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906065795221",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

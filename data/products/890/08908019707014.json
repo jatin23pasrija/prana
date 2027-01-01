@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908019707014",
+  "barcode_printed": "8908019707014",
+  "barcode_format": "EAN-13",
+  "name": "Dishwash Liquid",
+  "brand": "happi-planet",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Cocamidopropyl Betaine, Alfa Olefin Sulphonate, Sodium Chloride, Citric Acid, Sodium Gluconate, Potassium Sorbate, Fragrance Oil, Green Colour, Water",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908019707014",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

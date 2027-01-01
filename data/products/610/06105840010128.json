@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06105840010128",
+  "barcode_printed": "6105840010128",
+  "barcode_format": "EAN-13",
+  "name": "Donuts",
+  "brand": "prima",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wheat Flour, Water, Sugar, Vegetable shortening, Baking Agents E450, E500ii, Whole egg Powder, Milk Flavor & Butter Flavor (Nature identical), Humectant E422, Emulsifier E471, Vegetable oil of origin, Salt, Preservative E200, Potassium Sorbate (E202), Dextrose, starch, Color (E171), Hydrogenated vegetable oil (Cottonseed), Artificial Lemon Oil, Artificial Vanilla Flavor, Milk Powder, CAKE MARGARINE: Vegetable oil, Water, Salt, Vegetable emulsifiers (E471 (contains antioxidant E307, E304, E300 & E322), Fruity lace flavor antioxidants (E320 & E319), permitted colourings (E160b, E100, E160a (contains antioxidant E307), sequestrant (E385), Vitamin (A & D3), acidity regulators (E330, E341)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6105840010128",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06291100850112",
+  "barcode_printed": "6291100850112",
+  "barcode_format": "EAN-13",
+  "name": "Bottled Drinking Water",
+  "brand": "al-ain",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Chloride 45 mg/L, Bicarbonate 30 mg/L, Magnesium 13 mg/L, Calcium 8 mg/L, Sodium 8 mg/L, Sulfate 5 mg/L, Potassium 2 mg/L, Carbonate &lt;1 mg/L, Nitrate &lt;0.3 mg/L, Fluoride &lt;0.1 mg/L",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6291100850112",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

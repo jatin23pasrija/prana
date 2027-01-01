@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "09556247538093",
+  "barcode_printed": "9556247538093",
+  "barcode_format": "EAN-13",
+  "name": "Almond Milk Chocolate Confectionery",
+  "brand": "byblos",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Vegetable Fat (Palm Oil, Sunflower Oil), Almond (14%), Full Cream Milk Powder, Skim Milk Powder, Cocoa Powder, Cocoa Mass, Dextrin (INS 1400) As Thickener, Cocoa Butter, Soya Lecithin (INS 322 (i)) As Emulsifier, Glazing Agent (INS 904), Flavouring",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/9556247538093",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

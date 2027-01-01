@@ -3,16 +3,25 @@
   "gtin": "08904083300519",
   "barcode_printed": "8904083300519",
   "barcode_format": "EAN-13",
-  "name": "Milky mist butter",
+  "name": "Pasteurised table butter salted",
+  "brand": "milky-mist",
+  "category": "butter",
   "countries": [
     "IN"
   ],
+  "package": {
+    "quantity": {
+      "value": 100,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Milk Fat and iodized Salt Allergen Information: Contains Milk",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8904083300519",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +29,26 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

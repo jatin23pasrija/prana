@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901719141881",
+  "barcode_printed": "8901719141881",
+  "barcode_format": "EAN-13",
+  "name": "Melody Chocolaty",
+  "brand": "parle",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "SUGAR, LIQUID GLUCOSE, REFINED PALM OIL, COCOA SOLIDS (6.5 %), MILK SOLIDS, IODISED SALT, EMULSIFIER (SOY LECITHIN), ARTIFICIAL (VANILLA & CHOCOLATE) FLAVOURING SUBSTANCES",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901719141881",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

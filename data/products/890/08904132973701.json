@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08904132973701",
+  "barcode_printed": "8904132973701",
+  "barcode_format": "EAN-13",
+  "name": "Masala noodles",
+  "brand": "sil",
+  "category": "noodles",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 55,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "INSTANT NOODLES (90%)-REFINED WHEAT FLOUR (MAIDA), REFINED PALM OIL, IODISED SALT, ACIDITY REGULATORS (500(1), 501(1), 451(1)], THICKENER (415), SEASONING (10%)-IODISED SALT, SUGAR, MIXED SPICES (15.5%) (CUMIN POWDER, CORIANDER POWDER, RED CHILLI POWDER, BLACK PEPPER POWDER, GINGER POWDER, FENNEL, FENUGREEK POWDER], NOODLES POWDER [REFINED WHEAT FLOUR (MAIDA), REFINED PALM OIL IODISED SALT, ACIDITY REGULATORS (500(1), 501(1), 451(i)), THICKENER (415), DEHYDRATED ONION & GARLIC POWDER, HYDROLYSED VEGETABLE PROTEINS (GROUNDNUT & SOY), REFINED WHEAT FLOUR (MAIDA), FLAVOUR ENHANCERS (627, 631), REFINED PALM OIL, ACIDITY REGULATOR (330), YEAST EXTRACT, THICKENER (412), ANTICAKING AGENT (551), ANTIOXIDANTS (300, 319), NATURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904132973701",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

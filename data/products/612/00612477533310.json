@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00612477533310",
+  "barcode_printed": "0612477533310",
+  "barcode_format": "EAN-13",
+  "name": "Green Apple Flavoured Nata de Coco Drink",
+  "brand": "papa-nata",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "WATER, NATA DE COCO (14%), SUGAR, ACIDITY REGULATOR (INS 330), STABILIZER (INS 466, INS 418, INS 1450), PRESERVATIVES (INS 202, INS 211), ANTIOXIDANT (INS 300, INS 307b), ANTICAKING AGENT (INS 551), ARTIFICIAL COLOURS (INS 102, INS 133), ARTIFICIAL FLAVOURING SUBSTANCE (GREEN APPLE), NATURAL FLAVOURING SUBSTANCE",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0612477533310",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

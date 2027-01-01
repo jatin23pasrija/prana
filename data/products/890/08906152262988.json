@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906152262988",
+  "barcode_printed": "8906152262988",
+  "barcode_format": "EAN-13",
+  "name": "Puff Créme Lemon Flavoured",
+  "brand": "dilan-food",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 400,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "REFINED WHEAT FLOUR (56%), SUGAR (29%), REFINED EDIBLE VEGETABLE OIL (PALM OIL), INTERSIFIED FAT, SKIMED MILK POWDER, EDIBLE COMMON SALT, LEAVENING AGENTS [INS 500(ii), INS503(ii)], DOUGH CONDITIONER (INS 223), PERMITTED EMULSIFIERS (INS322, INS471(PLANT BASE)) AND ANTIOXIDANT (INS 319) CONTAINS PERMITTED FOOD COLOUR (INS 100) AND NATURE IDENTICAL FLAVOURING SUBSTANCE (LEMON).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906152262988",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

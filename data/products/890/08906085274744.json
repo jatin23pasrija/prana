@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906085274744",
+  "barcode_printed": "8906085274744",
+  "barcode_format": "EAN-13",
+  "name": "Chennai Special Chennai Mixture",
+  "brand": "amirtham",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Rice Flour (36%), Bengal Gram Flour, Refined Groundnut Oil, Colourant Extruded Rice, Roasted Chickpea, Edible Vegetable Fat, Refined Wheat Flour, Chilli Powder, Salt, Turmeric Powder, Sugar",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906085274744",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

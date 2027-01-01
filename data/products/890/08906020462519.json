@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906020462519",
+  "barcode_printed": "8906020462519",
+  "barcode_format": "EAN-13",
+  "name": "Cremtreat Delight Choco Hazelnut",
+  "brand": "modern",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Bun (75%): Refined Wheat Flour (Maida), Sugar, Yeast, Edible Vegetable Fat (Interesterified), Gluten, Cocoa Powder (2%), Food Color (150d), Iodized Salt, Nature Identical Flavouring Substances, Preservative (282), Emulsifier (481(i)), Antioxidant (300), Humectant (422, 420(ii)), Bun icing (25%): Sugar, Water, Sweetened Condensed milk, Cocoa powder (7%), Refined Palm oil, Stabilizers (1442, 406, 415), Emulsifier (471), Iodized Salt, Nature Identical Flavoring Substances*, Acidity Regulators (330, 331(iii)), Preservative (202)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906020462519",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

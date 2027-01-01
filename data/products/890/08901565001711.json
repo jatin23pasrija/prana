@@ -3,16 +3,24 @@
   "gtin": "08901565001711",
   "barcode_printed": "8901565001711",
   "barcode_format": "EAN-13",
-  "name": "Peppy cheese balls",
+  "name": "Cheese balls",
+  "brand": "peppy",
   "countries": [
     "IN"
   ],
+  "package": {
+    "quantity": {
+      "value": 50,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "NGREDIENTS: Corn Grit (60%), Refined Vegetable Oil Palm olein) (24%), Rice Grit (6%), Milk Solids (lactos hees powder, whey powder, skim milk), Maltodextrin Salt, Gum Acacia (INS 414), Permitted Natural Colour INS 160), Acidity Regulator (INS 270), Hydrolysed Vegetable Protein, Anticaking Agent (YNS 551). CONTAINS ADDED FLAVOURS (NATURAL AND NATURE IDENTICAL - CHEESE) CONTAINS PERMITTED NATURAL COLOURS Allergen advice: Contains Dairy & Soya",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901565001711",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +28,22 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

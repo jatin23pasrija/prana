@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908009477347",
+  "barcode_printed": "8908009477347",
+  "barcode_format": "EAN-13",
+  "name": "High Absorption Magnesium Glycinate",
+  "brand": "healthy-hey-nutrition",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Magnesium Glycinate, Bulking Agent (INS 460 (i)), Anticaking Agent (INS 341 (iii)), Vegetable Capsule Shell (HPMC) (INS 464), Binding Agent (INS 407), Preservative (INS 261 (i))",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908009477347",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

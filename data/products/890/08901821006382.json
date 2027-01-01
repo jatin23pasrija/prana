@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901821006382",
+  "barcode_printed": "8901821006382",
+  "barcode_format": "EAN-13",
+  "name": "Mango Dalla Pickle",
+  "brand": "druk",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Mango Cuts, Dalla Chilli (Akabare), Salt, Vegetable Oil, Red Pepper Powder, Coriander, Minced, Turmeric, Fennel, Fenugreek, Other Spices, Asafoetida, Acetic Acid (E 260), Paprika Extract (as natural food color E-160c), Sodium benzoate (E 211) (as preservative)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901821006382",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

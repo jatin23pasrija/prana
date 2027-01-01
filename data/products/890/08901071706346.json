@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08901071706346",
+  "barcode_printed": "8901071706346",
+  "barcode_format": "EAN-13",
+  "name": "Hershey's Kisses Almonds",
+  "brand": "hershey-s",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 92.4,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Sugar, Milk Solids (#22%), Cocoa Solids (#11%), Almond Bits (#11%), Cocoa Butter, Fractionated Vegetable Fat, Emulsifiers (442, 476) and Flavor (Artificial Flavoring Substance - Vanilla) CONTAINS COCOA BUTTER EQUIVALENT / VEGETABLE FAT IN ADDITION TO COCOA BUTTER ALLERGEN INFORMATION: CONTAINS MILK AND NUT. MAY CONTAIN WHEAT AND SOY",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901071706346",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

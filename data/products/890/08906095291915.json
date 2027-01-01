@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906095291915",
+  "barcode_printed": "8906095291915",
+  "barcode_format": "EAN-13",
+  "name": "Nippattu",
+  "brand": "adukale",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Rice Flour, Refined Rice Bran Oil, Refined Wheat Flour (Maida), Peanuts, Semolina, Fried Gram Dal, Fried Gram Flour, Asafoetida, Sesame Seeds, iodised Salt, Red Chilli Powder, and Curry Leaves.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906095291915",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

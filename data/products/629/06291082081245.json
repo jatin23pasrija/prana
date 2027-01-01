@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06291082081245",
+  "barcode_printed": "6291082081245",
+  "barcode_format": "EAN-13",
+  "name": "Peach Fruit Syrup",
+  "brand": "bubblebro",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "water, fructose-glucose syrup, fruit juice 60% from concentrate reconstituted, acidity regulator: citric acid, sweeteners (Sodium Cyclamate 6 g/L, Acesulfame-K 3.36 g/L), preservatives (potassium sorbate 0.72g/L, sodium benzoate), natural flavour, antioxidant: ascorbic acid, colour: beta-carotene",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6291082081245",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

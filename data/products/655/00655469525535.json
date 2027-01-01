@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "00655469525535",
+  "barcode_printed": "0655469525535",
+  "barcode_format": "EAN-13",
+  "name": "Jain Paneer Tikka Masala",
+  "brand": "eat-easy",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 95,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Paneer (22.2%), Tomato, Cashew, Green Capsicum, Raw Banana, Butter Powder, Condensed Creamer, Dairy Creamer, Edible Common Salt, Sugar, Kasuri Methi, Edible Vegetable Oil (Palm), Red Capsicum, Other Spices And Condiments. Allergens: Contains Casnew and dairy. Processed ina facility thataiso handles soya, mustara, sesame, groundnuts, wheat, dairy and nuts•",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0655469525535",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

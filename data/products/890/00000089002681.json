@@ -7,12 +7,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Karpura (Cinnamomum camphora) St.Bk. 10 mg, Neem (Azardirachta indica) Sd. Extract 0.1 mg, Nariyal (Cocos nucifera) Fr. oil 0.2 mg, Sitaphal (Annona squamosa) Sd. Powder 1 mg, Methylchloroisothiazolinone (and) Methylisothiazolinone, CI 42090, CI 47005, Sugandhit Dravya, Base containing excipient QS",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/89002681",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +21,14 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

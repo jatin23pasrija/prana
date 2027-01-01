@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06291082081184",
+  "barcode_printed": "6291082081184",
+  "barcode_format": "EAN-13",
+  "name": "Light Lemon-Lime Fruit Syrup",
+  "brand": "bubblebro",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, sugar, lemon juice 5%, lime juice 2%, acidity regulator: citric acid, sweeteners (sodium cyclamate, sodium saccharin, acesulfame K), preservative: sodium benzoate, antioxidant: ascorbic acid, natural flavouring, stabilizer: steviol glycosides, emulsifier: esters of wood resin",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6291082081184",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

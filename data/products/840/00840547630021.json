@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00840547630021",
+  "barcode_printed": "0840547630021",
+  "barcode_format": "EAN-13",
+  "name": "Barbecue Sauce",
+  "brand": "pran",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Tomato Paste, Tamarind Paste, Starch Powder, Sugar, Salt, Water, Molasses, Apple Cider Vinegar, Mustard Flour, Paprika, Garlic, Ginger, Cumin Seed, Bay Leaf, Onion, Food Color (E-150a), Acetic Acid (E-260), Sodium Benzoate (E-211), Flavor (BBQ)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0840547630021",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

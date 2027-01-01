@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08961102504013",
+  "barcode_printed": "8961102504013",
+  "barcode_format": "EAN-13",
+  "name": "Mello Marshmallow Chocolate Vanilla",
+  "brand": "candyland",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Hydrogenated Vegetable Fat, Glucose Syrup, Cocoa Powder, Skimmed Milk Powder, Dextrose, Whey Powder, Beef Gelatin (Halal), Modified Starch, Emulsifier Lecithin E-322, Artificial Food Flavor (Vanilla), Vanillin Powder and Tetra Sodium Pyrophosphate",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8961102504013",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906071451463",
+  "barcode_printed": "8906071451463",
+  "barcode_format": "EAN-13",
+  "name": "ginger garlic paste",
+  "brand": "9am",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 20,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "ANY SINCE 1998 Ginger Paste (45%), Garlic Paste (35%), Water, iodized Salt, Permitted Acidity Regulators 5 236 am INS 330), Permitted Stabilizing Agent (INS 415), Permitted Antioxidant (INS 300), Contains Permitted Class II preservative (INS 211)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906071451463",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

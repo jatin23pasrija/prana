@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "03273484142284",
+  "barcode_printed": "3273484142284",
+  "barcode_format": "EAN-13",
+  "name": "Pistachio Kunafa Dark Chocolate",
+  "brand": "raiqa-chocolate",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "COCOA MASS, COCOA BUTTER, COCOA POWDER, EMULSIFIER : SUNFLOWER LECITHIN, ARABIC GUM ( E414), PALM OIL, WHOLE MILK POWDER, SKIMMED MILK POWDER, MALTO DEXTRIN, WHEY POWDER, VANILLA POWDER, KUNAFA : FLOUR, WATER, SUGAR, MILK SALT, PISTACHIO (NATURAL)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/3273484142284",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

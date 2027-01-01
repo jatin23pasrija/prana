@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06291031010678",
+  "barcode_printed": "6291031010678",
+  "barcode_format": "EAN-13",
+  "name": "Apple Juice from Juice Concentrate No Added Sugar",
+  "brand": "marmum",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Purified Water, Apple Juice Concentrate, Apple Flavor (Natural & Nature Identical), Preservative (E202)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6291031010678",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

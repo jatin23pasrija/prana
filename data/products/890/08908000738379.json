@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908000738379",
+  "barcode_printed": "8908000738379",
+  "barcode_format": "EAN-13",
+  "name": "Pineapple Flavoured Drink",
+  "brand": "dailee",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "PURIFIED WATER, SUGAR, CARBONATING AGENT(INS 290), RECONSTITUTED LEMON CONCENTRATE (1%), ACIDITY REGULATORS (INS 330, INS 331(iii)), PERMITTED CLASS II PRESERVATIVE (INS 211), SWEETENER (INS 955), ADDED FLAVOURS (NATURE-IDENTICAL AND NATURAL FLAVOURING SUBSTANCES) (PINEAPPLE)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908000738379",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

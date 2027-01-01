@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06164002740822",
+  "barcode_printed": "6164002740822",
+  "barcode_format": "EAN-13",
+  "name": "Original Digestive Wheatmeal Biscuits",
+  "brand": "sunveat",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wheat flour, Vegetable fat, Sugar, Whole meal, Invert sugar syrup, Wheat bran, Whole milk powder, Margarine, Butter, Oats, Liquid glucose, Malt extract, Salt, Leavening agent (E500, E503), Emulsifying Agent(E322,E472e), Permitted food flavour",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6164002740822",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906095373048",
+  "barcode_printed": "8906095373048",
+  "barcode_format": "EAN-13",
+  "name": "Khatta Mitha Bhajiawala Savoury Mix",
+  "brand": "ramji-damodar",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Gram Flour, Edible Vegetable Oil, Rice Flake, Sugar, Gram Pulse, Peanut, Sago, Red Lentil (Masoor), Turmeric Powder, Edible Common Salt, Black Salt, Citric Acid [E-330], Chilli Powder",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906095373048",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

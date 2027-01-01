@@ -4,22 +4,17 @@
   "barcode_printed": "8906009512624",
   "barcode_format": "EAN-13",
   "name": "VVD Gold pure coconut oil",
+  "category": "edible-oil",
   "countries": [
     "IN"
   ],
-  "package": {
-    "quantity": {
-      "value": 1000,
-      "unit": "g"
-    }
-  },
   "ingredients_raw": "coconut oil",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906009512624",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -28,7 +23,7 @@
       "source": "s1",
       "confidence": "medium"
     },
-    "package": {
+    "category": {
       "source": "s1",
       "confidence": "medium"
     },
@@ -39,6 +34,6 @@
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

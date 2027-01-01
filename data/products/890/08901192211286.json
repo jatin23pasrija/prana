@@ -14,12 +14,13 @@
       "unit": "g"
     }
   },
+  "ingredients_raw": "White Onion Paste, Whole Milk (17%), Water, Low Fat Cream (7%), Cashew Nuts, Melon Seeds, Olive Oil, Clarified Butter (2%), iodized Salt, Maltodextrin, Ginger Paste, Garlic Paste, Plantation White Sugar, Cardamom, Fennel, White Pepper, Caraway, Cinnamon, Cloves, Mace, Bay Leaves, Acidity Regulator (INS. No 300) Allergen Advice: Contains Milk, Nut and Seeds.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901192211286",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -35,10 +36,14 @@
     "package": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

@@ -5,29 +5,16 @@
   "barcode_format": "EAN-13",
   "name": "Potato Chips Salted",
   "brand": "samrat",
+  "category": "chips",
   "countries": [
     "IN"
-  ],
-  "nutrition": [
-    {
-      "basis": "per_100g",
-      "values": {
-        "energy_kcal": 593,
-        "protein_g": 7,
-        "carbohydrate_g": 49,
-        "fat_g": 41,
-        "saturated_fat_g": 19,
-        "trans_fat_g": 4,
-        "sodium_mg": 210
-      }
-    }
   ],
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/0839423004223",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -40,13 +27,13 @@
       "source": "s1",
       "confidence": "medium"
     },
-    "nutrition": {
+    "category": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

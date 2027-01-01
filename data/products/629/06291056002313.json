@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06291056002313",
+  "barcode_printed": "6291056002313",
+  "barcode_format": "EAN-13",
+  "name": "Lemon & Mint Drink",
+  "brand": "al-ain-farms",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Purified Water, Sugar, Lemon Juice Concentrate, Concentrated Lemon Extract, Orange cells, Mint Flavour (Natural & Nature Identical), Stabilizers (E412 & E440(i)), Antioxidants (E300, E307c), Acidity Regulator (E330), Preservative (E202), Fruit Content 10%",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6291056002313",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

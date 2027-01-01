@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904300201827",
+  "barcode_printed": "8904300201827",
+  "barcode_format": "EAN-13",
+  "name": "Mario Butter Jeera Biscuits",
+  "brand": "parle",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "REFINED WHEAT FLOUR (MAIDA), EDIBLE VEGETABLE OIL (REFINED PALM OIL), SUGAR, INVERT SUGAR SYRUP, CUMIN SEEDS (1.8%), RAISING AGENTS (503(ii), 500(ii)), IODIZED SALT, LIQUID GLUCOSE, BUTTER (0.95%), MILK SOLIDS, EMULSIFIERS (471 & 322), MASALA POWDER (SPICES & CONDIMENTS), CONTAINS ADDED FLAVOURS (ARTIFICIAL & NATURE IDENTICAL FLAVOURING SUBSTANCES (CUMIN, BUTTER, VANILLA & MASALA) & NATURAL COLOUR ANNATTO 160B(ii)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904300201827",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

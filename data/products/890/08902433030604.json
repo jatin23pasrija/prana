@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08902433030604",
+  "barcode_printed": "8902433030604",
+  "barcode_format": "EAN-13",
+  "name": "Snickers",
+  "brand": "mars",
+  "category": "chocolate",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 460,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Milk chocolate (37%): Sugar, Milk solids, Cocoa butter, Cocoa solids, Edible vegetable fat Palm oil), Dextrose, Emulsifier (322); Centre filling (63%): Liquid glucose, Peanuts (18%), Sugar, Fractionated vegetable fat, Milk solids, iodized salt Cocoa solids, Edible vegetable fats &lt;5% (Sal fat, Palm oil), Dextrose, Emulsifier (322).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8902433030604",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

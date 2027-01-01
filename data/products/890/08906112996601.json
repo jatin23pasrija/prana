@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08906112996601",
+  "barcode_printed": "8906112996601",
+  "barcode_format": "EAN-13",
+  "name": "Digestive Ragi & Jowar",
+  "brand": "protein-chef",
+  "category": "biscuits",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Whole Wheat Flour (Atta) (26%), Refined Rice Bran Oil, Sugar, Jowar Flour (14%), Ragi Flour (9%), Wheat Bran, Defatted Peanut Flour, Whole Milk Powder, Invert Syrup, Butter, Peanut Protein Isolate, Malt Extract, Liquid Glucose, Raising Agents [INS 503(ii), INS 500(ii), INS 450(i)) Emulsifiers [INS 471, INS 472e, INS 322(i)], iodised Salt, Nature Identical Flavours.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906112996601",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

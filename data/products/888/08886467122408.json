@@ -15,12 +15,13 @@
       "unit": "g"
     }
   },
+  "ingredients_raw": "Dried Potato (42%), Edible Vegetable Oil (Palm Oil), Rice Flour, Starch, Sour Cream & Onion Seasoning (Sugar, Milk Solids (15%), Salt, Spices & Condiments (Onion Powder (10%), Parsley Flake), Flavouring Substances (Natural & Nature Identical), Maltodextrin, Cheese Powder (Cheese), Emulsifier (INS 339(iii)), Hydrolysed Vegetable Protein, Anticaking Agent (INS 551), Edible Vegetable Oils (Coconut Oil, Palm Oil), Emulsifier (INS 414), Flavour Enhancers (INS 627, 631), Emulsifier (INS 471), Maltodextrin, Acidity Regulator (INS 330))",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8886467122408",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -40,10 +41,14 @@
     "package": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

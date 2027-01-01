@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901719301070",
+  "barcode_printed": "8901719301070",
+  "barcode_format": "EAN-13",
+  "name": "Parle-G Gluco Biscuits",
+  "brand": "parle",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "WHEAT FLOUR, SUGAR, HYDROGENATED VEGETABLE OIL, INVERT SYRUP, SALT, SKIMMED MILK POWDER, RAISING AGENTS [AMMONIUM BICARBONATE (E 503 (ii)), SODIUM BICARBONATE (E 500 (ii))], ARTIFICIAL VANILLA FLAVOUR, EMULSIFIER OF VEGETABLE ORIGIN (DI-ACETYL TARTARIC ACID ESTERS OF MONO AND DIGLYCERIDES (E 472e))",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901719301070",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

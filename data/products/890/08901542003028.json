@@ -8,12 +8,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Milk Solids, Corn Syrup Solids, Sugar, Flavours, Colours (120, 160a), Minerals (Calcium, Phosphorus, Magnesium, Iron, Zinc, Manganese, Copper, Iodine, Molybdenum, Selenium), Emulsifier (322 (Soy)), Vitamins (Vitamin C, Vitamin E, Niacin, Vitamin B6, Vitamin B1, Vitamin A, Folic Acid, Vitamin K, Vitamin D, Vitamin B12)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901542003028",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -25,10 +26,14 @@
     "brand": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

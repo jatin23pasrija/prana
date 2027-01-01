@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08904474001179",
+  "barcode_printed": "8904474001179",
+  "barcode_format": "EAN-13",
+  "name": "Atta Bread",
+  "brand": "bonn",
+  "category": "bread",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Whole Wheat Flour - (Atta - 84.53%), Water, Sugar, Wheat Gluten, Yeast, iodized Salt, Malt Extract, Edible Vegetable oil (Sunflower Oil), Preservatives [INS 280, INS 281 & INS 200], Emulsifiers [INS 472e, INS 481 (i) & INS 471], Acidity Regulators [INS 297 & INS 270], Flour Improvers [INS 1100 (i) & INS 1104] and Antioxidant [INS 300].",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904474001179",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

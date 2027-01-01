@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904113900603",
+  "barcode_printed": "8904113900603",
+  "barcode_format": "EAN-13",
+  "name": "Oven Fresh Special Suji Rusk 100% Vegetarian",
+  "brand": "kidys",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Refined Wheat Flour Maida (61%), Sugar, Bakery Shortening, Edible Vegetable Oil (cotton Seed), Suji (4%), Skimmed Milk Powder, Milk & Milk Product (2%), Yeast, Salt, Elaichi Dana, Saunf, Flour Improver (INS 510, 923, 1100), Antioxidant (INS 300)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904113900603",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

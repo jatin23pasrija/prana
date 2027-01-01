@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904018614414",
+  "barcode_printed": "8904018614414",
+  "barcode_format": "EAN-13",
+  "name": "Gujarati Mukhwas",
+  "brand": "chandan",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Fennel Seeds, Coriander Seeds, Sesame Seeds, Anise Seeds, Lemon Powder, Carom Seeds (Ajwain)], Mango Kernels, Pumpkin Seeds, Turmeric & Edible Salt.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904018614414",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

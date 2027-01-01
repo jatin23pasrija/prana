@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08901393025804",
+  "barcode_printed": "8901393025804",
+  "barcode_format": "EAN-13",
+  "name": "chupa chups Tubes",
+  "brand": "chupa-chups",
+  "category": "candy",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 80,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Sugar, glucose syrup, wheat flour, humectant (E420), acids (E330, E296), dextrose, maltodextrin, acidity regulator (E331), gelling agent (E440), vegetable oil (palm), flavorings, fruit and vegetable concentrates (black carrot, safflower), glazing agent (E903), colors (E171, E100, E160a), emulsifier (E471), salt, stabilizer (E415), may contain milk.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901393025804",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

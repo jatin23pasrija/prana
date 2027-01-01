@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08906059372056",
+  "barcode_printed": "8906059372056",
+  "barcode_format": "EAN-13",
+  "name": "Brown Bread",
+  "brand": "bakers-world",
+  "category": "bread",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wheat Flour, Water, Wheat Bran (F), Sugar, Yeast, Salt, Vegetable Oil (Palm, Sunflower), Preservative: Calcium Propionate, Wheat Gluten, Flour Treatment Agent (E300, E1100), Full Fat Soya Flour",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906059372056",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

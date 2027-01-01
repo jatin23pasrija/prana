@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908024600201",
+  "barcode_printed": "8908024600201",
+  "barcode_format": "EAN-13",
+  "name": "Corn Munch Korean Kimchi",
+  "brand": "makinos",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Stone Ground Corn (58%), Maltodextrin (from Corn), Natural (Paprika, Ginger) & Nature-Identical (Chilli, Garlic, Onion, Ginger) Flavours, Iodised Salt, Spices & Condiments, Edible Vegetable Oil (Corn Oil), Sugar, Hydrolysed Vegetable Protein (Soy), Acidity Regulators (INS 330, INS 296), Flavour Enhancers (INS 627, INS 631), Vinegar Powder, Anticaking Agent (INS 551)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908024600201",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

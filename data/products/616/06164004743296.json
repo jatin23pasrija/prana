@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06164004743296",
+  "barcode_printed": "6164004743296",
+  "barcode_format": "EAN-13",
+  "name": "SHAPIES Chocolatey Hoops",
+  "brand": "bidco",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wholegrain Wheat Flour, Wheat Flour, Sugar, Fat-Reduced Cocoa Powder, Maltodextrin, Salt, Potassium Chloride, Calcium Carbonate, Milk Chocolate Flavour, Niacin, Iron, Vitamin B6, Riboflavin (B2), Thiamin (B1), Folic Acid, Vitamin D, Vitamin B12",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6164004743296",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

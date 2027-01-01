@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08909081003912",
+  "barcode_printed": "8909081003912",
+  "barcode_format": "EAN-13",
+  "name": "Baked Creations French Style Butter Délice Cookies",
+  "brand": "sunfeast",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "MAIDA (REFINED WHEAT FLOUR), BUTTER (24.2%), SUGAR, MILK SOLIDS, IODIZED SALT, RAISING AGENT [503(ii)], EMULSIFIER [LECITHIN (FROM SOYABEAN)]",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8909081003912",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08901047000713",
+  "barcode_printed": "8901047000713",
+  "barcode_format": "EAN-13",
+  "name": "Santa Fe black beans",
+  "brand": "chefree",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 250,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Cooked Black Beans, Water, Tomato Paste, Sweet Corn, Garlic, Refined Sunflower oil, Salt, Cumin, Green Chilli, Cilantro, Red Chilli Powder, Black Pepper.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901047000713",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

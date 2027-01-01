@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906015501247",
+  "barcode_printed": "8906015501247",
+  "barcode_format": "EAN-13",
+  "name": "Chicken Sausages Italian",
+  "brand": "eatsy",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Chicken (72%), Water (18%), Soya Protein Isolate, Bread Crumbs (Contains Acidity Regulator INS-260 and Preservative INS-282), Cornflour, Iodised Salt, Spices, Acidity Regulator (INS-451), Sugar, Preservative (INS-250)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906015501247",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

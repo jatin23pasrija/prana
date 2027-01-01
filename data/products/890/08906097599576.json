@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906097599576",
+  "barcode_printed": "8906097599576",
+  "barcode_format": "EAN-13",
+  "name": "Apple Dryp",
+  "brand": "fast-up",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Purified water, Acidity regulator [INS 330], Nature identical flavour (Apple), Acidity regulator [INS 296], Sodium chloride, Potassium chloride, Magnesium oxide, Nature identical flavour (Peach), Sweetener [INS 955], Preservative [INS 211], Zinc sulphate, Nature identical flavour (Green apple), D-Calcium pantothenate (Vitamin B5), Nicotinamide (Vitamin B3), Manganese sulphate, Pyridoxine hydrochloride (Vitamin B6), Thiamine hydrochloride (Vitamin B1), Biotin (Vitamin B7), Sodium selenite, Cyanocobalamin (Vitamin B12)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906097599576",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

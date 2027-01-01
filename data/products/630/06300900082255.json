@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06300900082255",
+  "barcode_printed": "6300900082255",
+  "barcode_format": "EAN-13",
+  "name": "Thousand Island Dressing",
+  "brand": "raw-a",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Pulsified Water, Sunflower Oil, Sugar, Tomato Paste, Salt, Stabilizers: E1422, E415, Basil, Garlic Puree, Thyme, Oregano Chopped, Rosemary, Black Pepper, Natural Flavouring, White Onion Chopped, White Onion Powder, Egg Yolk Powder, Acidity Regulators: E260, E330, Garlic Powder, Nature-Identical Cucumber Flavour, Mustard Powder, Nature-Identical Lemon Oil Flavour, Preservative: E202, Anticaking Agent: E407a, Color: E150d, Spice Extracts, Onion Extract, Antioxidants: E319, E385",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6300900082255",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

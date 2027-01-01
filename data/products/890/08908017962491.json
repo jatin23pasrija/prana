@@ -4,16 +4,18 @@
   "barcode_printed": "8908017962491",
   "barcode_format": "EAN-13",
   "name": "Instant Noodles",
-  "brand": "wickedgud",
+  "brand": "wicked-gud",
+  "category": "noodles",
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Instant Noodles: Whole Wheat Flour (Attal, Refined Bran Oil, iodized Salt, Starch, Wheat Gluten, Potassium Chloride, Stabilizer (INS 508, INS 412), H 451(1), Acidity Regulators (INS 500 (i), INS 501 (i)) Seasoning Mix: Salt, Hydrolyzed Vegetable Protein, Spices (Chill, Pepper), Soya Sauce Powder, Flavou Enhancers (E 621, E 635), Vegetable Powders & Flakes (Onion, Garlic, Tomato, Mushroom, Cabbage, Carrot, Green Onion), Sugar, Acidity Regulator (E330), Edible Vegetable Oil, Anticaking Agent (551)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8908017962491",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -25,10 +27,18 @@
     "brand": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

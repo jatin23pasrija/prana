@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06281036026668",
+  "barcode_printed": "6281036026668",
+  "barcode_format": "EAN-13",
+  "name": "Dinamita Flamin' Hot Lime",
+  "brand": "doritos",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Maize Grain, Vegetable Oil (Palmolein), Flamin Hot Chili & Lime Seasoning [Flavour Enhancers (E621, E508, E635), Acidity Regulators (E330, E500(ii), E260), Sugar, Maltodextrin (Corn), Salt, Hydrolyzed Vegetable Protein (Soya), Anti-Caking Agents (E551, E552), Colour (E160c), Vegetable Concentrate (Radish And Carrot), Onion Powder, Cayenne Pepper Powder, Garlic Powder, Natural Flavourings (Chilli, Lime), Yeast Extract, Nature Identical Savoury Flavouring]",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6281036026668",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

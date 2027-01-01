@@ -8,35 +8,19 @@
   "countries": [
     "IN"
   ],
-  "nutrition": [
-    {
-      "basis": "per_serving",
-      "serving": {
-        "description": "1 portion (30 g)",
-        "quantity": {
-          "value": 30,
-          "unit": "g"
-        }
-      },
-      "values": {
-        "energy_kcal": 159,
-        "protein_g": 2.3,
-        "carbohydrate_g": 13.06,
-        "sugars_g": 0.14,
-        "fat_g": 10.98,
-        "saturated_fat_g": 3.36,
-        "trans_fat_g": 0,
-        "fibre_g": 1,
-        "sodium_mg": 182.25
-      }
+  "package": {
+    "quantity": {
+      "value": 180,
+      "unit": "g"
     }
-  ],
+  },
+  "ingredients_raw": "Rice Flour, Refined Rice Bran Oil, Urad Dal Flour, Butter (7.38%), Fried Gram Flour, iodized Salt, Sesame Seeds, Cumin Seeds, Asafoetida, and Black Pepper. Allergen Advice: May contain Wheat, cereals containing Gluten, Nuts, Milk, and Soy.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906095291199",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -49,13 +33,17 @@
       "source": "s1",
       "confidence": "medium"
     },
-    "nutrition": {
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

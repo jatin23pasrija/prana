@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08902979029834",
+  "barcode_printed": "8902979029834",
+  "barcode_format": "EAN-13",
+  "name": "Crispy Murukku",
+  "brand": "garden",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Refined wheat flour (Maida), Refined Palmolein oil, Black gram flour, Dehusked bengal gram flour (Besan), Rice flour, Iodised salt, Cumin, Bishop seeds (Ajwain), Black sesame seeds",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8902979029834",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}
