@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901063164505",
+  "barcode_printed": "8901063164505",
+  "barcode_format": "EAN-13",
+  "name": "Kreamz Chocolate",
+  "brand": "tiger",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "REFINED WHEAT FLOUR (MAIDA), SUGAR, INTERESTERIFIED VEGETABLE FAT, REFINED PALM OIL, INVERT SUGAR SYRUP, MAIZE STARCH, COCOA SOLIDS (0.6%), RAISING AGENTS [503(ii) & 500(ii)], COLOURS [150c, 150d & 150a], IODISED SALT, EMULSIFIER [322(i)], MILK SOLIDS, NATURE IDENTICAL & ARTIFICIAL (VANILLA) FLAVOURING SUBSTANCES, MINERALS, DOUGH CONDITIONER [223], AND VITAMIN",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901063164505",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

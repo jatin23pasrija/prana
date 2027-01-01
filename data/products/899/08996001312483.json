@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08996001312483",
+  "barcode_printed": "8996001312483",
+  "barcode_format": "EAN-13",
+  "name": "Cheese flavoured crackers",
+  "brand": "malkist",
+  "category": "biscuits",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 680,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Refined Wheat Flour, Edible Vegetable Oil (Palmolein Oil)-contains Antioxidant (BHA), Sugar (15.8%), Whey Powder, Glucose Syrup, Milk Solids (1.67%) (SMP), Cheese Powder (1.62%) (Cheese, Maltodextrin), Tapioca Starch, Raising Agents (INS 503, INS 500), iodized Salt, Baker's Yeast, Malt Extract (0.42%), Butter, Emulsifier INS 322) Vitamin Premix (Thiamine Mononitrate, Riboflavin, Pyridoxine Hydrochloride, Cyanocobalamin), Synthetic Colour (INS 102, INS 110), Artificial Flavour Cheese.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8996001312483",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

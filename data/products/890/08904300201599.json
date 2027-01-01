@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904300201599",
+  "barcode_printed": "8904300201599",
+  "barcode_format": "EAN-13",
+  "name": "Cashew Biks",
+  "brand": "mario",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "REFINED WHEAT FLOUR (MAIDA), SUGAR, EDIBLE VEGETABLE OIL (REFINED PALM OIL), CASHEW NUTS (3.0%), INVERT SUGAR SYRUP, EDIBLE STARCH, EMULSIFIERS (322, 471), RAISING AGENTS (500(ii), 503(ii)), MILK SOLIDS, IODIZED SALT",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904300201599",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

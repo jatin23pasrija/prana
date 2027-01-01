@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "07622202819278",
+  "barcode_printed": "7622202819278",
+  "barcode_format": "EAN-13",
+  "name": "5 Star 3D Chocolate",
+  "brand": "cadbury",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "FILLED CHOCOLATE. Centre Filling 67%*: Sugar, Liquid Glucose, Interesterified Vegetable Fat, Milk Solids, Hydrogenated Vegetable Oil, Wheat Crisps 4%* (Refined Wheat Flour (Maida), Sugar, Corn Starch, Iodised Salt, Palm Kernel Oil, Leavening Agents (450(i), 500(ii), 341(i))), Invert Sugar, Cocoa Solids 2%*, Humectant (422), Emulsifiers (322, 471), Iodised Salt, Flavours (Nature identical, Artificial (Vanilla) Flavouring substances), Nature identical and Artificial (Vanilla and Caramel) Flavouring Substances, Milk Chocolate 33%*: Sugar, Cocoa Butter, Milk Solids (5%*), Lactose, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature identical and Artificial (Vanilla) Flavouring substances)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/7622202819278",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

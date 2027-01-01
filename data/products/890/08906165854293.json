@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906165854293",
+  "barcode_printed": "8906165854293",
+  "barcode_format": "EAN-13",
+  "name": "Beetroot Chips Chatpata",
+  "brand": "healthy-master",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 30,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Beetroot puree 60-80%, Urad dal flour 20%, Tapioca starch 12%, Rice flour 4%, Rice bran oil 3%, Spices and Condiments 1% Allergen: The product is packed in a facility that also handles nuts and soy.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906165854293",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

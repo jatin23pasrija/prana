@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08908025458047",
+  "barcode_printed": "8908025458047",
+  "barcode_format": "EAN-13",
+  "name": "Organic Plant-Based Protein Vanilla",
+  "brand": "orgaheal",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Protein Blend: Organic Pea Protein, Organic Yellow Lentil Protein, Organic Un-Hulled Mung Bean Protein, Organic Coconut Milk Powder, Organic Vanilla Powder, Sunflower lecithin, Sweetener (INS 960), Organic Guar Gum (Binding Agent), Sea Salt, Probiotics: 5 Billion CFU Bacillus Coagulans, 5 Billion CFU Bacillus Subtilis (At time of manufacture)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8908025458047",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

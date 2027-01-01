@@ -7,12 +7,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "Water, Mineral Oil, Glycerine, Glyceryl Monostearate, Cetyl Alcohol, Dimethicone, Stearic Acid, Lanolin Anhydrous, Cyclopentasiloxane (and) Phenyl Trimethicone (and) Dimethiconol (and) C12-15 Alkyl Benzoate (and) Dimethicone Crosspolymer, Butyrospermum Parkii (Shea) Butter, Isopropyl Palmitate, Triethanolamine, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Disodium EDTA, Triticum Vulgare (Wheat) Germ Oil, Ethylhexyl Methoxycinnamate, Hydrolyzed Jojoba Esters, Methyl Paraben, Propyl Paraben, Butylated Hydroxytoluene, Perfume",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8904035422191",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -20,10 +21,14 @@
     "name": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

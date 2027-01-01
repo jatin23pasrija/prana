@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08964004770807",
+  "barcode_printed": "8964004770807",
+  "barcode_format": "EAN-13",
+  "name": "Whole Wheat Slices",
+  "brand": "peek-freans",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wheat Flour, Sugar, Wheat Bran, Vegetable Oil (Palm), High Fructose Syrup, Malt (Barley), Dextrose, Dextrin, Salt, Emulsifier (Soy Lecithin E322), Raising Agents (Ammonium Bicarbonate E503, Sodium Bicarbonate E500), Dough Conditioner (Sodium Metabisulphite E223)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8964004770807",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

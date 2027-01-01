@@ -3,17 +3,19 @@
   "gtin": "08906010503482",
   "barcode_printed": "8906010503482",
   "barcode_format": "EAN-13",
-  "name": "Tomato Twist",
+  "name": "Crunchem Tomato Twist",
+  "brand": "balaji-wafers",
   "category": "chips",
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "POTATO (81%), EDIBLE VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWINGS: PALMOLEIN, GROUNDNUT), **SEASONING [SUGAR, EDIBLE COMMON SALT, MALTODEXTRIN, SPICES & CONDIMENTS (CHILLI, CUMIN, CLOVE, CINNAMON), DEHYDRATED VEGETABLE POWDER (TOMATO (1%), ONION, GARLIC), ACIDITY REGULATOR (INS 296, INS 330), ANTICAKING AGENT (INS 551 FLAVOUR ENHANCER (INS 627, INS 631), FLAVOUR (NATURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES)]. **AS FLAVOURING & SEASONING AGENT",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906010503482",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -22,13 +24,21 @@
       "source": "s1",
       "confidence": "medium"
     },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
     "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

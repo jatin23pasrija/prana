@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906163833405",
+  "barcode_printed": "8906163833405",
+  "barcode_format": "EAN-13",
+  "name": "Date Bites Apple Pie",
+  "brand": "farmley",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Dates, Almonds, Cashew Nuts, Dried Apple (5%), Pistachios, Ghee, Cinnamon Powder (0.6%), Honey(0.5%)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906163833405",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

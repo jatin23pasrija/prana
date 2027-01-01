@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06281012034564",
+  "barcode_printed": "6281012034564",
+  "barcode_format": "EAN-13",
+  "name": "Cocktail",
+  "brand": "playo",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "water, acidity regulator (citric acid), stabilizer (sodium carboxymethyl cellulose, gum arabic, glycerol esters of wood rosins), natural identical multifruit flavouring, sweeteners (sucralose 0.20 mg/ml, acesulfame K 0.04 mg/ml), sugar, colour (carotenes, beta-apo-8'-carotenal)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6281012034564",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08905110008439",
+  "barcode_printed": "8905110008439",
+  "barcode_format": "EAN-13",
+  "name": "Gel Bar",
+  "brand": "fiama",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 625,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "SODIUM SALTS OF FATTY ACIDS, AQUA, PROPYLENE GLYCOL, GLYCERIN, SODIUM LAURETH SULFATE, SORBITOL, SODIUM CHLORIDE, FRAGRANCE, POLY(ETHYLENE GLYCOL) BIS(CARBOXYMETHYL) ETHER, ACETIC ACID, NATURAL EXTRACT OF BEARBERRY, NATURAL EXTRACT OF BLACKCURRANT TETRASODIUM EDTA, TETRASODIUM ETIDRONATE, BHT, BUTYLPHENYL METHYLPROPIONAL, COUMARIN, HEXYL CINNAMAL, LIMONENE, LINALOOL, C151319, CI 74160, CI 17200.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8905110008439",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

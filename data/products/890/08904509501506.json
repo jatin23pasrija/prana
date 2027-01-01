@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904509501506",
+  "barcode_printed": "8904509501506",
+  "barcode_format": "EAN-13",
+  "name": "Pure Ghee Clarified Butter",
+  "brand": "golden-monkey",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Clarified Butter (Milk)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904509501506",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

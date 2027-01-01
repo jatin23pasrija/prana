@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906161390801",
+  "barcode_printed": "8906161390801",
+  "barcode_format": "EAN-13",
+  "name": "Garlic Bhujia",
+  "brand": "let-s-try",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 25,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Chickpeas Pulse Flour, Edible Vegetable Oil (Groundnut Oil), Starch, Garlic Paste (2.4%), iodised Salt and Red Chilli Powder.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906161390801",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

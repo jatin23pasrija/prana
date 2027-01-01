@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00820294001053",
+  "barcode_printed": "0820294001053",
+  "barcode_format": "EAN-13",
+  "name": "Bombay Mixture Namkeen",
+  "brand": "bhikharam-chandmal",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Chickpeas flour (30%), Edible Vegetable oil (Palmolein oil and/or Cotton seed oil and/or Corn oil), Green peas (7%), Rice flakes (6%), Red lentils (6%), Peanut (5%), Chickpea splits (4%), Edible Common salt, Red Chilli powder (1.5%), Sugar powder, Coriander, Ginger powder, Blackpepper powder, Acidity Regulator (INS 330), CONTAINS NATURAL COLOUR (INS100(i)) & SYNTHETIC COLOUR (INS134 - FD&C BLUE NO. 1)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0820294001053",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

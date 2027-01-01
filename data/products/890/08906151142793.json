@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906151142793",
+  "barcode_printed": "8906151142793",
+  "barcode_format": "EAN-13",
+  "name": "Marine collagen",
+  "brand": "tata-1mg",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 210,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Marine Collagen Peptide, Acidity regulator [INS 330 Maltodextrin, Natural flavour (Orange), Hyaluronic Acid, Grape Seed extract, L-Ascorbic Acid, Sweetener [INS-955), DL-alpha - tocopheryl acetate, Artificial Colour [INS 110] & D-Biotin.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906151142793",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08461116589728",
+  "barcode_printed": "8461116589728",
+  "barcode_format": "EAN-13",
+  "name": "Bread",
+  "brand": "continental-bakers",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 580,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Flour, Sugar, Vegetable Oil, Hydrogenated Vegetable Oil, Salt, Yeast, and Preservatives",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8461116589728",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

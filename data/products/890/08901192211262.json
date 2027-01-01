@@ -4,7 +4,7 @@
   "barcode_printed": "8901192211262",
   "barcode_format": "EAN-13",
   "name": "Fresh Palak Gourmet Gravy",
-  "brand": "catch",
+  "brand": "kitchen-art",
   "countries": [
     "IN"
   ],
@@ -14,12 +14,13 @@
       "unit": "g"
     }
   },
+  "ingredients_raw": "Spinach, Onion Paste, Tomato Paste, Water, Olive Oil, Ghee, Ginger Paste, Garlic Paste, Coriander Whole, iodized Salt, Green Chilli, Cumin Whole, Chillies and Capsicum Whole Turmeric Whole, Cinnamon, Pink Peppercom, Green Cardamom, Cloves, Mace, Bay Leaves.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901192211262",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -35,10 +36,14 @@
     "package": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

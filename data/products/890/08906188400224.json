@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08906188400224",
+  "barcode_printed": "8906188400224",
+  "barcode_format": "EAN-13",
+  "name": "Roasted Rice cracker Peanut mix chilli garlic",
+  "brand": "kari-kari",
+  "category": "biscuits",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 50,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Peanut (38%), Rice (27%), Starch (Corn), Soy Sauce (Water, Soybean, Wheat, Salt), Dehydrated Vegetable Powder (Garlic, Onion), iodized Salt, Maltodextrin (Corn), Cane Sugar, Sunflower Oil, Spice and Herb (Chilli, Parsley), Acidity Regulator (330), Black Salt, Thickener (1404), Flavour Enhancer (627, 631), Colour (150a, 160c), Flavour, Yeast Extract CONTAINS: Peanut, Soy, Wheat, Gluten May contain Sesame. Produced in premises that processes Sesame and Nuts.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906188400224",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

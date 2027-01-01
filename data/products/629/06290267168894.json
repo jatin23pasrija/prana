@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "06290267168894",
+  "barcode_printed": "6290267168894",
+  "barcode_format": "EAN-13",
+  "name": "No Added Sugar Dark Pistachio Kunafa",
+  "brand": "i-love-dubai",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 100,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Filling: whole and skimmed Milk powder(cow), vegetable oil (Non-hydrogenated), roasted kunafa(Wheat flour, corn starch, vegetable fat filled powder milk, sugar syrup, salt, vegetable oil(non-hydrogenated) , water), pistachio, Natural flavor(pistachio), Natural flavor(vanilla), salt, Chocolate: Cocoa beans, Cocoa butter, emulsifier: Ammonium phosphatide(E442), emulsifier: Polyglycerol polyricinoleate (from vegetable)(E476), Natural vanilla powder",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6290267168894",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

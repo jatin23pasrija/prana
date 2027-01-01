@@ -5,16 +5,23 @@
   "barcode_format": "EAN-13",
   "name": "Dairy Milk Bites Hazelnut",
   "brand": "cadbury",
+  "category": "chocolate",
   "countries": [
     "IN"
   ],
-  "ingredients_raw": "Milk Chocolate (74%) (Sugar, Milk Solids (16%), Cocoa Butter, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature Identical and Artificial (Vanilla Flavouring Substances)), Hazelnuts (23%), Glazing Agent (904), Stabilizers (414, 1400), Sugar, Liquid Glucose.",
+  "package": {
+    "quantity": {
+      "value": 54,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Milk Chocolate (74%*) (Sugar, Milk Solids (16%*), Cocoa Butter, Cocoa Solids, Fractionated Fat, Emulsifiers (442, 476), Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring Substances)), Hazelnuts (23%*), Glazing Agent (904), Stabilizers (414, 1400), Sugar, Liquid Glucose. CONTAINS COCOA BUTTER EQUIVALENT IN ADDITION TO COCOA BUTTER Allergen Information: Contains Milk, Tree Nuts (Hazelnut) and Soy. May Contain Other Tree Nuts",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/7622202325328",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -27,6 +34,14 @@
       "source": "s1",
       "confidence": "medium"
     },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
     "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
@@ -34,6 +49,6 @@
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

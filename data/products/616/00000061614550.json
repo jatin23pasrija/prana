@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00000061614550",
+  "barcode_printed": "61614550",
+  "barcode_format": "EAN-8",
+  "name": "Lemon Flavoured",
+  "brand": "mirinda",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Carbonated water, sugar, acidulant(citric acid), emulsifier (gum arabic), preservative (sodium benzoate), flavour (lemon), antioxidant(ascorbic acid), caramel colour (E150d)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/61614550",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

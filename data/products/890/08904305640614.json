@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08904305640614",
+  "barcode_printed": "8904305640614",
+  "barcode_format": "EAN-13",
+  "name": "Hyderabadi chicken dum biryani",
+  "brand": "freshtohome",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 500,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Basmati Rice, Chicken Thigh (38%), Curd, Ghee, Refined Sunflower Oil, Ginger Garlic Paste, Red Chilli, Fried Onion, Mint Leaves, Coriander Leaves, iodised Salt, Coriander Powder, Garam Masala, Turmeric, Kasuri Methi, Cardamom, Cinnamon and Cloves Ready to Heat Frozen Cooked Meat Product Allergen Information: Contains Milk.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904305640614",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

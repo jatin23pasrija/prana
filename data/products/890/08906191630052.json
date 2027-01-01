@@ -5,15 +5,23 @@
   "barcode_format": "EAN-13",
   "name": "Millet Wafer Var",
   "brand": "phabulous",
+  "category": "biscuits",
   "countries": [
     "IN"
   ],
+  "package": {
+    "quantity": {
+      "value": 40,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "PEA PROTEIN, MILLET (BAJRA FLOUR), NO ADDED SUGAR WHITE CHOCOLATE (SWEETENER (INS 965(1), EDIBLE VEGETABLE FAT MILK SOLIDS, EMULSIFIER (INS 322(0)), COCONUT OIL, SKIMMED MILK POWDER, NATURE IDENTICAL FLAVOUR-STRAWBERRY, PERMITTED FOOD COLOUR (INS 129), SWEETENER (INS 965), EDIBLE COMMON SALT, LEAVENING AGENT (INS 500), EMULSIFIER (INS 322(i)) THANS FAT FREE PRESERVATIVE FREE THIS FOOD IS BY ITS NATURE GLUTEN FREE CONTAINS NATURALLY OCCURRING SUGARS ALLERGEN: CONTAINS MILK & SOY POLYOLS MAY HAVE LAXATIVE EFFECT KEEP AWAY FROM DIRECT SUNLIGHT",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8906191630052",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -25,10 +33,22 @@
     "brand": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

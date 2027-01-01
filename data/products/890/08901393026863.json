@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901393026863",
+  "barcode_printed": "8901393026863",
+  "barcode_format": "EAN-13",
+  "name": "Juzt Jelly Jungle Land",
+  "brand": "alpenliebe",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Sugar, Liquid Glucose, Thickeners (INS 1440, INS 1404), Acidity Regulators (INS 330, INS 331 (iii)), Fruit Juice Concentrates* (0.58%) (Banana (0.21%), Apple (0.16%), Orange (0.12%), Strawberry (0.09%)), Hydrolysed Vegetable Protein, Flavour (Nature-Identical Flavouring Substances), Colours (INS 102, INS 129, INS 110, INS 133)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901393026863",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

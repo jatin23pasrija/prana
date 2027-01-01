@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "03948725108342",
+  "barcode_printed": "3948725108342",
+  "barcode_format": "EAN-13",
+  "name": "Exquisite Chocolates Open Secret Dark Topped with Nuts & Berries",
+  "brand": "fabelle",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Composite chocolate (80%) (Cocoa solids, Sugar, Cocoa butter, Dehydrated cranberries (3.6%), Almond (2.4%), Pistachio nuts (2.4%), Cashew nuts (2.4%), Dehydrated blueberries (2.4%), Emulsifier [Lecithin (from soyabean)], Iodized salt and Nature identical flavouring substances), Centre filling (Dark choco mousse) (20%) (Sugar, Refined palmolein, Cocoa solids, Emulsifiers [Mono - and di-glycerides of fatty acids (from palm oil), Lecithin (from soyabean)], Iodized salt and Nature identical flavouring substances)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/3948725108342",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

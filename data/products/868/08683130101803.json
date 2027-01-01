@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "gtin": "08683130101803",
+  "barcode_printed": "8683130101803",
+  "barcode_format": "EAN-13",
+  "name": "Magnum mini dbl choco",
+  "countries": [
+    "IN"
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8683130101803",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906050580320",
+  "barcode_printed": "8906050580320",
+  "barcode_format": "EAN-13",
+  "name": "Pizza Pasta Sauce Classic Marinara",
+  "brand": "fric-bergen",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Tomato Paste, Water, Sugar, Soyabean Oil, Salt, Garlic Paste, Ginger Paste, Onion Powder, Basil, Oregano, Parsley, Spices, Condiments & Herbs, Spice Extracts, Permitted Acidity Regulator (INS260), Permitted Thickening Agents (INS1422, INS415), PERMITTED CLASS II PRESERVATIVE (INS211)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906050580320",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "09552860349795",
+  "barcode_printed": "9552860349795",
+  "barcode_format": "EAN-13",
+  "name": "Micro Ground Coffee 3 in 1",
+  "brand": "optitect",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "non-dairy creamer (glucose syrup solids, hydrogenated vegetable fat, sodium caseinate (milk protein), stabilizers (E340ii), (E451i), emulsifiers (E471), (E472c), anticaking agent (E551), colouring (E160a)), instant coffee, microground coffee, salt, sucralose",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/9552860349795",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

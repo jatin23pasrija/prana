@@ -5,38 +5,16 @@
   "barcode_format": "EAN-13",
   "name": "Honey",
   "brand": "patanjali",
+  "category": "honey",
   "countries": [
     "IN"
-  ],
-  "nutrition": [
-    {
-      "basis": "per_serving",
-      "serving": {
-        "description": "0.75 tbsp (16 g)",
-        "quantity": {
-          "value": 16,
-          "unit": "g"
-        }
-      },
-      "values": {
-        "energy_kcal": 50,
-        "protein_g": 0,
-        "carbohydrate_g": 13,
-        "sugars_g": 13,
-        "fat_g": 0,
-        "saturated_fat_g": 0,
-        "trans_fat_g": 0,
-        "fibre_g": 0,
-        "sodium_mg": 0
-      }
-    }
   ],
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8904109489211",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -49,13 +27,13 @@
       "source": "s1",
       "confidence": "medium"
     },
-    "nutrition": {
+    "category": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

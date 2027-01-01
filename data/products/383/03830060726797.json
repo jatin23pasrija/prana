@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "03830060726797",
+  "barcode_printed": "3830060726797",
+  "barcode_format": "EAN-13",
+  "name": "Iron Gummies",
+  "brand": "sensilab",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "bulking agents: sucrose, glucose syrup, water, bulking agent: sucrose syrup, gelling agent: citrus pectin, acidity regulator: citric acid, L-ascorbic acid, ferrous fumarate, acidity regulator: trisodium citrate, natural grape flavor, elderberry juice concentrate, cyanocobalamin, black carrot juice concentrate, pteroylmonoglutamic acid",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/3830060726797",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

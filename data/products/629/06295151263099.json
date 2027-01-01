@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06295151263099",
+  "barcode_printed": "6295151263099",
+  "barcode_format": "EAN-13",
+  "name": "Mango Fruit Drink",
+  "brand": "sunsei",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Purified water, Mango concentrate, Mango Pulp, Mixed fruit concentrates (Grape, Apple, Peach, and Pear), Acidity regulator (Citric acid), Mango flavoring, Food Stabilizers (Cellulose gum, Xanthan gum), Antioxidant (E300), Natural flavoring",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6295151263099",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

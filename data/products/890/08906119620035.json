@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906119620035",
+  "barcode_printed": "8906119620035",
+  "barcode_format": "EAN-13",
+  "name": "Bread",
+  "category": "bread",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 600,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "REFINED WHEAT FLOUR (MAIDA), SUGAR, YEAST, IODISED SALT, EDIBLE VEG. OIL (PALMOLEIN), GLUTEN POWDER, PERMITTED PRESERVATIVES (INS 280, INS 281), EMULSIFIER (INS 471 (1) INS 481 (1)), SOYA FLOUR, ANTI OXIDANT (INS 300), FLOUR IMPROVERS (INS 923, INS 1100).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906119620035",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

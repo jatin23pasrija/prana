@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06251124008012",
+  "barcode_printed": "6251124008012",
+  "barcode_format": "EAN-13",
+  "name": "Extra Fizz",
+  "brand": "7up",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "CARBONATED WATER, ACIDULANTS (CITRIC ACID, MALIC ACID), CITRUS FLAVOR (NATURAL), ACIDITY REGULATOR (SODIUM CITRATE), SWEETENERS (ASPARTAME*** 51MG/250ML RECOMMENDED DAILY ALLOWANCE IS 40MG/KG OF BODY WEIGHT, SUCRALOSE 21MG/250ML RECOMMENDED DAILY ALLOWANCE IS 15MG/KG OF BODY WEIGHT, ACESULFAME POTASSIUM 21MG/250ML RECOMMENDED DAILY ALLOWANCE IS 15MG/KG OF BODY WEIGHT), PRESERVATIVE (SODIUM BENZOATE), STABILIZER (POLYSORBATE)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6251124008012",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

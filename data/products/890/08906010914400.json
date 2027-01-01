@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08906010914400",
+  "barcode_printed": "8906010914400",
+  "barcode_format": "EAN-13",
+  "name": "Tender Coconut Ice Cream with Coconut chunks",
+  "brand": "dairy-day",
+  "category": "ice-cream",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 59,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Milk Solids, Water, Sugar, Tender Coconut Preparation (15%) [Tender Coconut (7.5%), Sugar, Coconut Milk, Coconut Water, Condensed Milk, Stabilizer (INS 415), Thickener (INS 412), Nature Identical Flavouring Substance (Coconut)], Emulsifier (INS 471,477), Stabilizer (INS 410,412), Natural Flavouring Substance (Tender Coconut)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906010914400",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

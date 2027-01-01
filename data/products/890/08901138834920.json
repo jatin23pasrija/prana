@@ -4,21 +4,26 @@
   "barcode_printed": "8901138834920",
   "barcode_format": "EAN-13",
   "name": "Koflet-h",
+  "brand": "himalaya",
   "countries": [
     "IN"
   ],
-  "ingredients_raw": "Sucrose, Glucose syrup, Honey, Flavouring Honey, Flavouring Lemon, Terminalia chebula pericarp extract, Menthol, Syzygium aromaticum flower bud oil, Alpinia galanga rhizome extract, Zingiber officinale rhizome extract, Piper longum fruit extract, Piper nigrum fruit extract",
+  "ingredients_raw": "Захар, глюкоза, ментол, аромат на мед, аромат на лимон, пречистена вода.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901138834920",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
   "provenance": {
     "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
       "source": "s1",
       "confidence": "medium"
     },
@@ -29,6 +34,6 @@
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

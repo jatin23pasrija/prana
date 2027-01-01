@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08906117365433",
+  "barcode_printed": "8906117365433",
+  "barcode_format": "EAN-13",
+  "name": "Moong Papad",
+  "brand": "country-delight",
+  "category": "bread",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Green Gram Flour (45%), Black Gram Flour (45%), Salt, Sajji Khar, Black Pepper (2.2%), Edible Vegetable Oil (Sunflower Oil), Asafoetida. Allergen Information: May contain Wheat Gluten & Nuts.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906117365433",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

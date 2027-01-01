@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08904004413083",
+  "barcode_printed": "8904004413083",
+  "barcode_format": "EAN-13",
+  "name": "Haldirams chips",
+  "category": "chips",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Potato (89%), Refined Palmolein Oil, Refined Sugar, lodised Salt, *Spices & Condiments [Garlic (0.48%), Tomato, Onion, Red Chilli (0.40%), Basil], Dextrose, Starch, Acidity Regulators (INS 262(i), INS 260, INS 330), Hydrolysed Vegetable Protein (Soy), Anticaking Agent (INS 551), Edible Vegetable Oil (Sunflower Oil), Colour (INS 160c), Flavour Enhancers (INS 627, INS 631), Natural & Nature Identical Flavouring Substances",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8904004413083",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

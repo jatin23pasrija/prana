@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00767461808513",
+  "barcode_printed": "0767461808513",
+  "barcode_format": "EAN-13",
+  "name": "Cheese Crackers",
+  "brand": "koala-picks",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Organic Unbleached Flour (Gluten), Cheese (Pasteurised Cows Milk, Dairy Cultures, Salt, Vegetarian Rennet), Unsalted Butter (Milk), Extra Virgin Olive Oil, Baking Powder, Honey, Garlic Powder, Pink Himalayan Salt",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0767461808513",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

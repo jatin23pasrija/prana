@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906084693799",
+  "barcode_printed": "8906084693799",
+  "barcode_format": "EAN-13",
+  "name": "Punjabi Tadka",
+  "brand": "om-sweets-snacks",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Edible Vegetable Oil (Palmolein/Cotton Seed), Gram Flour, Potato Flakes, Starch, Moth Dal Flour, Spices & Condiments (Edible Iodized Salt, Sugar, Maltodextrin, Corn Starch, Black Pepper, Cumin, Clove, Big Cardamom, Amchur, Chilly (Red), Chilly (Yellow), Garlic and Onion Powder, Dhania, Tomato Powder), Acidity Regulator INS 330, Flavour Enhancer INS 625, Nature Identical flavours",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906084693799",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

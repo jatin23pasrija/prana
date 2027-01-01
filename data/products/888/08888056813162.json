@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08888056813162",
+  "barcode_printed": "8888056813162",
+  "barcode_format": "EAN-13",
+  "name": "Signature Spicy Singapore Fried Noodles",
+  "brand": "koka",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Noodles: Wheat Flour, Palm Oil, Salt., Seasoning: Canola Oil, Sugar, Salt, Yeast Extract, Hydrolyzed Soy Protein, Tomato Powder, Chili Powder (for Paprika), Disodium 5'-ribonucleotide (Disodium Inosinate, Disodium Guanylate), Corn Starch), Garlic Flavor (Sesame, Soy), Ginger Flavor.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8888056813162",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

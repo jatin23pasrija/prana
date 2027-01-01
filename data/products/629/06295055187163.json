@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "06295055187163",
+  "barcode_printed": "6295055187163",
+  "barcode_format": "EAN-13",
+  "name": "Classic Mayonnaise",
+  "brand": "american-harvest",
+  "category": "sauce",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Water, Vegetable Oil, Sugar, Thickener (Modified Starch E1414), Egg Yolk, Salt, Mustard, Acidity Regulator (Acetic Acid E260), Acidity Regulator (Citric Acid E330), Thickener (Xanthan Gum E415), Preservative (Sodium Benzoate E211, Potassium Sorbate E202), Spice Extract (Onion, Paprika), Calcium Disodium EDTA E385 to preserve flavour",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6295055187163",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

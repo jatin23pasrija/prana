@@ -4,16 +4,18 @@
   "barcode_printed": "8909081003394",
   "barcode_format": "EAN-13",
   "name": "WOWZERS",
+  "brand": "sunfeast",
   "category": "biscuits",
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "MAIDA (REFINED WHEAT FLOUR), ENROBING CRÈME (21.3%) (SUGAR, INTERESTERIFIED VEGETABLE FAT, MILK SOLIDS, SEASONING (MILK SOLIDS, MALTODEXTRIN, IODIZED SALT, REFINED PALM OIL, CHEESE POWDER (0.05%), ANTICAKING AGENT (551), STABILIZER (339(ii)), SUGAR, NATURAL FLAVOURS & NATURE IDENTICAL FLAVOURING SUBSTANCES, SPICE EXTRACT), IODIZED SALT, EMULSIFIERS (LECITHIN (FROM SOYABEAN), NATURE IDENTICAL FLAVOUR ENHANCER (635), SPICE EXTRACT), IODIZED SALT, EMULSIFIERS (FROM CASTOR OIL)), STARCH, WHEAT GLUTEN, RAISING AGENTS (503(ii), 500(ii)), IODIZED SALT, MALT EXTRACT, MILK SOLIDS, ARTIFICIAL FLAVOURING SUBSTANCES (CHEESE), EMULSIFIER (MONO - AND DIGLYCERIDES OF FATTY ACIDS (FROM PALM OIL)), FLOUR TREATMENT AGENT (223), NATURE IDENTICAL FLAVOURING SUBSTANCES, NATURAL FLAVOURS & NATURAL FLAVOURING SUBSTANCES",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8909081003394",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -22,13 +24,21 @@
       "source": "s1",
       "confidence": "medium"
     },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
     "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

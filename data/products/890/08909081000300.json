@@ -15,12 +15,13 @@
       "unit": "g"
     }
   },
+  "ingredients_raw": "MAIDA (REFINED WHEAT FLOUR), SUGAR, REFINED PALM OIL, HYDROGENATED VEGETABLE OIL, INVERT SYRUP, COLOURS (150c, 150d, 133, 129 COCOA SOLIDS, RAISING AGENTS [503(ii), 500(ii), 450(i)], 1ODIZED SALT, ARTIFICIAL FLAVOURING SUBSTANCES (VANILLA, CHOCOLATE), EMULSIFIERS (LECITHIN (FROM SOYABEAN), POLYSORBATE 60 (FROM PALM)], HUMECTANT (1520). CONTAINS WHEAT, SOY. MAY CONTAIN NUT, MILK, SULPHITE",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8909081000300",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -40,10 +41,14 @@
     "package": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

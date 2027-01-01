@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08936036027419",
+  "barcode_printed": "8936036027419",
+  "barcode_format": "EAN-13",
+  "name": "O’Rice Crackers",
+  "brand": "orion",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Japanese rice (56.97%), edible vegetable starch (thickener 1420), sugar (14.29%), edible vegetable oil (palm oil), milk solids, antioxidant (INS 320), common salt (10.67%), natural & nature identical flavouring substance (rice)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8936036027419",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

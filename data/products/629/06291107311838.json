@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06291107311838",
+  "barcode_printed": "6291107311838",
+  "barcode_format": "EAN-13",
+  "name": "Pro Munch Protein Puffs Flamin Ketchup Flavor",
+  "brand": "crispo",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Corn Grits, Milk Protein Isolate (Cow's Milk), Wheat Flour, Tomato Powder, Salt, Sugar, Natural Color Paprika Oleoresin (E 160C), Anti-Caking Agent (E 551), Natural Flamin Ketchup Flavor, Non-Hydrogenated Vegetable Oil (Palm Olein)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6291107311838",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

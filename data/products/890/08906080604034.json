@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08906080604034",
+  "barcode_printed": "8906080604034",
+  "barcode_format": "EAN-13",
+  "name": "Strawberry Jello",
+  "brand": "top-secret",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 125,
+      "unit": "ml"
+    }
+  },
+  "ingredients_raw": "HOLD HERE WE DO NOT PURCHA IS BROKEN/PAC TO SECRE DIGOCOLS WATER, SUGAR, APPLE CONCENTRATE (1.5%) ACIDITY FLATORS ([330, 332, 37705 RANGURS (NATURE OSDAL OLD NATURAL HONESTANCES), BOFLOUR FOOD COLOU CARRAGEENAN AND 522 STRAWBERRY NUTR Serv Se TED 10% FRUIT JUICE EE",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906080604034",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

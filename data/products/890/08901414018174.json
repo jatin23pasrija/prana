@@ -14,36 +14,13 @@
       "unit": "g"
     }
   },
-  "nutrition": [
-    {
-      "basis": "per_serving",
-      "serving": {
-        "description": "30 g",
-        "quantity": {
-          "value": 30,
-          "unit": "g"
-        }
-      },
-      "values": {
-        "energy_kcal": 150,
-        "protein_g": 3,
-        "carbohydrate_g": 18,
-        "sugars_g": 14,
-        "fat_g": 7,
-        "saturated_fat_g": 1,
-        "trans_fat_g": 0,
-        "fibre_g": 0,
-        "sodium_mg": 10
-      }
-    }
-  ],
   "ingredients_raw": "Sugar (Sucrose), Sesame Seed (38%), Liquid Glucose, Clarified Butter, Pistachio (0.6%), Cardamom (0.3%), E110",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901414018174",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -60,10 +37,6 @@
       "source": "s1",
       "confidence": "medium"
     },
-    "nutrition": {
-      "source": "s1",
-      "confidence": "medium"
-    },
     "ingredients_raw": {
       "source": "s1",
       "confidence": "medium"
@@ -71,6 +44,6 @@
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08906202920929",
+  "barcode_printed": "8906202920929",
+  "barcode_format": "EAN-13",
+  "name": "White Sliced Bread",
+  "brand": "zeppoli-bakers",
+  "category": "bread",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 600,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Refined Wheat Flour (Maida), Sugar, Hydrogenated Refined Palm Oil, Refined Palmolein Oil, Refined Rice Bran Oil, Refined Soyabean Oil, Hydrogenated Refined Sesame Oil, Yeast, Edible Common Salt, Calcium Propionate (INS 282), Soya Flour, Gluten, Bread Improver [Starch, Soya, Improver (INS 170i), Antioxidant (INS 300), Enzymes (INS 11001)].",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906202920929",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

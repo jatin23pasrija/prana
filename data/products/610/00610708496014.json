@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "00610708496014",
+  "barcode_printed": "0610708496014",
+  "barcode_format": "EAN-13",
+  "name": "Gourmet Trail Mix",
+  "brand": "rostaa",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 35,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Roasted - Salted Almonds & Cashews, Candies, Dried Cranberries, Black Raisins, Pineapple Chunks, Diced - Kiwi, Guava, Papaya & Pomelo",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0610708496014",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "06251043000999",
+  "barcode_printed": "6251043000999",
+  "barcode_format": "EAN-13",
+  "name": "Baking Powder",
+  "brand": "unknown",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 230,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Corn starch, Sugar, Sodium bicarbonate, acid sodium pyrophosphate, mono-calcium phosphate. (Product does not contain wheat)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6251043000999",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

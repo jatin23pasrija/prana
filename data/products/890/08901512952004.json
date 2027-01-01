@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08901512952004",
+  "barcode_printed": "8901512952004",
+  "barcode_format": "EAN-13",
+  "name": "High Protein Oats Chocolate",
+  "brand": "sundrop-heart",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 500,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Rolled Oats (51.7%), Texturized Soy Protein (20%), Dry Fruit, Nut & Seeds (10%) (Pumpkin Seeds, Sunflower Seeds, Almonds, Raisins, Chia Seeds), Cocoa Solids (8%), Protein Blend (6%) (Soy Protein Isolate, Whey Protein Concentrate), Rice Bran Oil, Pink Salt, Dark Chocolate (0.1%) & Sweeteners (INS 955, INS 960).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901512952004",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

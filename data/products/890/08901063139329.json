@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "gtin": "08901063139329",
+  "barcode_printed": "8901063139329",
+  "barcode_format": "EAN-13",
+  "name": "bourbon",
+  "brand": "britannia",
+  "category": "biscuits",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 50,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "REFINED WHEAT FLOUR (MAIDA), SUGAR (33%), REFINED PALM OIL, EDIBLE MAIZE STARCH, COCOA SOLIDS (2.7%), MILK SOLIDS, RAISING AGENTS [500(ii)& 503(ii)], EMULSIRERS [471& 322(i)] AND IODISED SALT. CONTAINS PERMITTED NATURAL (150a&150d)&SYNTHETIC (122,110, 133&102) FOOD COLOURS AND ADDED FLAVOURS (NATURE IDENTICAL&ARTIFICIAL (VANILLA, CHOCOLATE MILK MILKY COCOA) FLAVOURING SUBSTANCES CONTAINS WHEAT, MILK AND SOYA",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901063139329",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00107010207013",
+  "barcode_printed": "0107010207013",
+  "barcode_format": "EAN-13",
+  "name": "Cola",
+  "brand": "milaf",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Carbonated water, Date Extract (Date Juice Concentrate, Glucose-Fructose), Acidifiers (Citric Acid E330), Acidity regulator (Sodium Citrate E331), Natural Citrus Flavor, Yellow color Tartrazine** (E102), Sodium benzoate (E211 as a preservative), Emulsifier (Arabic Gum E414)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0107010207013",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

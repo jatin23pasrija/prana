@@ -14,12 +14,13 @@
       "unit": "g"
     }
   },
+  "ingredients_raw": "Gombo, oignon, tomate, eau, huile de tournesol, ail, graines de melon, gingembre, sel, amidon de maïs, feuilles de coriandre, épices (coriandre, piment, cumin, feuille de laurier, poivre noir, cannelle, clou de girofle, cardamome noire, étoile Anis, fenouil, gingembre séché, sel, carvi, ail, gingembre sec, macis, gramme du bengale, gramme noir, noix de muscade, fenugrec, graines de pavot, casse, feuilles de fenugrec, asafoetida, moutarde), piment vert, poudre de piment rouge, cumin, Poudre de coriandre, poudre de curcuma, poudre de mangue sèche, feuilles de fenugrec séchées. Avertissement d'allergène: Pour les allergènes - veuillez consulter les ingrédients en gras. Produit dans un établissement qui manipule des cacahuètes, des noix, des soja et sésame.",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901552011747",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -35,10 +36,14 @@
     "package": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08886300990799",
+  "barcode_printed": "8886300990799",
+  "barcode_format": "EAN-13",
+  "name": "Mongolian Salt Tea",
+  "brand": "melosa",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 240,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Non-dairy creamer [Glucose Syrup, Hydrogenated Vegetable Oil (Palm), Sodium Caseinate, Emulsifier (E471), Stabilizer(E340ii), Anti-caking Agent (E551)], Salt, Instant Tea Powder",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8886300990799",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "gtin": "08906161391518",
+  "barcode_printed": "8906161391518",
+  "barcode_format": "EAN-13",
+  "name": "Oats Coconut Cookies",
+  "brand": "let-s-try",
+  "category": "biscuits",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wheat Flour (23%), Brown Sugar, Edible Vegetable Fat (Shortening), Coconut (11%), Oats (11%), Milk (6%), Butter, Glucose, Custard Powder, Arrowroot Powder, Honey (0.6%), Edible Vegetable Oil (Refined Cotton Seed Oil), Raising Agents [INS 500(ii), INS 503(ii), INS 450(i)], iodised Salt, Artificial Flavouring Substances (Coconut, Milk, Butter).",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906161391518",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

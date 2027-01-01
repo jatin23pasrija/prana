@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906097540660",
+  "barcode_printed": "8906097540660",
+  "barcode_format": "EAN-13",
+  "name": "Luxury Wafers Vanilla",
+  "brand": "sapphire",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wafer [Refined Wheat Flour, Sugar, Hydrogenated Vegetable Fat (Palm), Artificial Flavour Vanilla, Common Edible Salt, Emulsifier: Soy Lecithin (E 322)], Cream [Sugar, Hydrogenated Vegetable Fat (Palm), Milk Solids, Artificial Flavour Vanilla, Common Edible Salt, Emulsifier: Soy Lecithin (E 322)]",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906097540660",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

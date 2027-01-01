@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08906080230356",
+  "barcode_printed": "8906080230356",
+  "barcode_format": "EAN-13",
+  "name": "Induben Khakhrawala Plain Khakhra",
+  "brand": "lkc",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Whole Wheat Flour (62.40%), Sorghum Flour (20.80%), Palmolein Oil (14.56%), lodised Salt (2.25%)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8906080230356",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

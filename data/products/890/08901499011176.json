@@ -9,12 +9,13 @@
   "countries": [
     "IN"
   ],
+  "ingredients_raw": "MULTIGRAIN FLOUR MIX (71.8%) {CORN MEAL (40.2%), WHEAT FLOUR (ATTA) (18.4%), WHOLE OATS FLOUR (8.6%), REFINED WHEAT FLOUR (MAIDA) (4.6%)}, SUGAR, IODIZED SALT, MINERALS, COLOURS {(INS162), (INS160c(i)), (INS100(i))}, VEGETABLE EXTRACT (BLACK CARROT EXTRACT), FLAVOUR (NATURE IDENTICAL), VITAMINS, ANTIOXIDANT (INS 307b)",
   "sources": [
     {
       "id": "s1",
       "type": "open_database",
       "url": "https://world.openfoodfacts.org/product/8901499011176",
-      "retrieved_at": "2026-09-01",
+      "retrieved_at": "2027-01-01",
       "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
     }
   ],
@@ -30,10 +31,14 @@
     "category": {
       "source": "s1",
       "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
     }
   },
   "verification": {
     "status": "unverified",
-    "last_verified": "2026-09-01"
+    "last_verified": "2027-01-01"
   }
 }

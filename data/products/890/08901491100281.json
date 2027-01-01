@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "gtin": "08901491100281",
+  "barcode_printed": "8901491100281",
+  "barcode_format": "EAN-13",
+  "name": "Sizzlin Hot Chips",
+  "category": "chips",
+  "countries": [
+    "IN"
+  ],
+  "package": {
+    "quantity": {
+      "value": 52.9,
+      "unit": "g"
+    }
+  },
+  "ingredients_raw": "Potato (83%), Edible Vegetable Oil*, *Seasoning (Maltodextrin, Spices and Condiments, iodised Salt, Sugar, Acidity Regulator (330), Flavour Enhancers (627,631), Beetroot Powder, Yeast Extract, Edible Vegetable Oil (Sunflower Oil), Butter Milk Powder, Anticaking Agent (551)). *As flavouring agent. To know the specific type of oil used and its saturated fat value, match the symbol ◊ or # with the last character of batch number where ◊ denotes Palmolein and # denotes Rice Bran Oil. ALLERGEN ADVICE: Contains Milk",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901491100281",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "category": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "package": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

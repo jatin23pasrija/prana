@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "08901058033212",
+  "barcode_printed": "8901058033212",
+  "barcode_format": "EAN-13",
+  "name": "Munch Bites",
+  "brand": "nestle",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Choco Coated Wafer, Sugar, Refined Wheat Flour (Maida), Hydrogenated Vegetable Fats, Fractionated Vegetable Fat, Milk Solids, Cocoa Solids, Emulsifiers (Soya Lecithin, Sunflower Lecithin), Raising Agent (500(ii)), Yeast, Iodized Salt, Flour Treatment Agent (516), Artificial (Vanilla) Flavouring Substances",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/8901058033212",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

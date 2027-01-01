@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "06219990201036",
+  "barcode_printed": "6219990201036",
+  "barcode_format": "EAN-13",
+  "name": "Crunch",
+  "brand": "alvido",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Wheat flour, sugar, whole cow's milk powder, skimmed cow's milk powder, cow's whey powder, non-hydrogenated vegetable oils (palm fruit oil), raising agents (sodium bicarbonate, sodium diphosphate), table salt, natural vanilla flavor, emulsifier soy lecithin E322, hazelnut flavor",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/6219990201036",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}

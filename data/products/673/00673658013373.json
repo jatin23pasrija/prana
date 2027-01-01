@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "gtin": "00673658013373",
+  "barcode_printed": "0673658013373",
+  "barcode_format": "EAN-13",
+  "name": "Nature Chocolate Dubai Chocolate Stick Knafa Pistachio",
+  "brand": "aura",
+  "countries": [
+    "IN"
+  ],
+  "ingredients_raw": "Milk Chocolate (Sugar, Vegetable fat - Palm ( fully hydrogenated & non-hydrogenated), MILK Solids (cow), Cocoa Powder, Emulsifier: SOY LECITHIN (E322), Artificial Flavouring (Vanillin)), PISTACHIO CREAM (Sugar, vegetable fat-palm (non-hydrogenated and fully hydrogenated), MILK solids (cow), PISTACHIO, Emulsifier: SOY LECITHIN (E322), natural flavor (PISTACHIO), artificial flavoring (vanillin), colors (Curcumin/Turmeric E100, Indigo Carmine Blue E132)), Knafeh (WHEAT, sugar, Vegetable oil, Skimmed Milk Powder, Butter, Vanilla Flavouring, Salt), Phyllo sheets (WHEAT flour, vegetable ghee (Palm), water, butter ghee (cow), sugar, glucose, fresh, unsalted butter (cow), MILK powder (cow), salt)",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "open_database",
+      "url": "https://world.openfoodfacts.org/product/0673658013373",
+      "retrieved_at": "2027-01-01",
+      "licence": "ODbL-1.0 (database), DbCL-1.0 (contents)"
+    }
+  ],
+  "provenance": {
+    "name": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "brand": {
+      "source": "s1",
+      "confidence": "medium"
+    },
+    "ingredients_raw": {
+      "source": "s1",
+      "confidence": "medium"
+    }
+  },
+  "verification": {
+    "status": "unverified",
+    "last_verified": "2027-01-01"
+  }
+}
